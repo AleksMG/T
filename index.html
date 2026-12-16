@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>АВАТАР 102 · индексный PNG · файл 41 616 байт</title>
+<title>АВАТАР 102 · фото не тронуто, сообщение в чанке</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/unbounded/700.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/unbounded/800.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter/400.css">
@@ -93,13 +93,13 @@ main{position:relative;z-index:1;max-width:1680px;margin:0 auto;padding:calc(var
 @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 
 .canon{display:flex;align-items:center;gap:15px;padding:15px 17px;border-radius:var(--rm);margin-bottom:16px;
-  border:1px solid rgba(34,224,255,.42);background:linear-gradient(120deg,rgba(34,224,255,.1),rgba(7,8,18,.6));flex-wrap:wrap}
-.canon-num{font-family:var(--disp);font-weight:800;font-size:clamp(23px,3.7vw,36px);line-height:1;color:var(--cyan);flex-shrink:0}
+  border:1px solid rgba(182,255,61,.42);background:linear-gradient(120deg,rgba(182,255,61,.1),rgba(7,8,18,.6));flex-wrap:wrap}
+.canon-num{font-family:var(--disp);font-weight:800;font-size:clamp(21px,3.3vw,32px);line-height:1;color:var(--acid);flex-shrink:0}
 .canon-txt{flex:1;min-width:210px}
-.canon-txt b{font-family:var(--disp);font-weight:700;font-size:13.5px;display:block;margin-bottom:3px;color:var(--cyan)}
+.canon-txt b{font-family:var(--disp);font-weight:700;font-size:13.5px;display:block;margin-bottom:3px;color:var(--acid)}
 .canon-txt span{font-size:12.5px;color:var(--mute)}
-.canon-tag{font-family:var(--mono);font-size:10.5px;color:var(--acid);border:1px solid rgba(182,255,61,.35);
-  background:rgba(182,255,61,.09);border-radius:20px;padding:4px 11px;flex-shrink:0}
+.canon-tag{font-family:var(--mono);font-size:10.5px;color:var(--cyan);border:1px solid rgba(34,224,255,.35);
+  background:rgba(34,224,255,.09);border-radius:20px;padding:4px 11px;flex-shrink:0}
 
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
 .card{border:1px solid var(--line2);border-radius:var(--rl);padding:17px;position:relative;overflow:hidden;
@@ -212,8 +212,6 @@ main{position:relative;z-index:1;max-width:1680px;margin:0 auto;padding:calc(var
 .lbar{display:flex;height:26px;border-radius:7px;overflow:hidden;border:1px solid var(--line2)}
 .lbar-seg{display:flex;align-items:center;justify-content:center;min-width:0;transition:width .35s cubic-bezier(.2,.7,.3,1);position:relative;overflow:hidden}
 .lbar-seg span{font-family:var(--mono);font-size:9px;font-weight:700;white-space:nowrap;padding:0 5px;position:relative;z-index:2}
-.lbar-seg.sig{background:linear-gradient(135deg,#3a3f66,#2a2e4d)}
-.lbar-seg.sig span{color:var(--cool)}
 .lbar-seg.photo{background:linear-gradient(135deg,var(--amber),#c47a05)}
 .lbar-seg.photo span{color:#241700}
 .lbar-seg.msg{background:linear-gradient(135deg,var(--cyan),#0a8fa8)}
@@ -295,20 +293,39 @@ textarea::placeholder,input::placeholder{color:var(--mute2)}
 .scrim{position:fixed;inset:0;z-index:79;background:rgba(2,2,7,.7);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .3s}
 .scrim.is-on{opacity:1;pointer-events:auto}
 
+.detectors{display:grid;gap:10px}
+.det{border:1px solid var(--line);border-left-width:4px;border-radius:var(--rm);padding:13px 15px;background:rgba(4,5,12,.55);
+  display:flex;align-items:flex-start;gap:12px}
+.det.is-clean{border-left-color:var(--acid)}
+.det.is-warn{border-left-color:var(--amber)}
+.det.is-signal{border-left-color:var(--magenta)}
+.det.is-idle{border-left-color:var(--mute2)}
+.det-icon{width:26px;height:26px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;
+  background:rgba(196,208,255,.08);color:var(--mute)}
+.det.is-clean .det-icon{background:rgba(182,255,61,.14);color:var(--acid)}
+.det.is-warn .det-icon{background:rgba(255,176,32,.14);color:var(--amber)}
+.det.is-signal .det-icon{background:rgba(255,45,120,.14);color:var(--magenta)}
+.det-body{flex:1;min-width:0}
+.det-name{font-family:var(--disp);font-weight:700;font-size:13px;color:var(--paper);margin-bottom:3px}
+.det-detail{font-family:var(--mono);font-size:10.5px;color:var(--mute);word-break:break-word;line-height:1.5}
+.det-note{font-size:11px;color:var(--mute2);margin-top:5px;line-height:1.45}
+.det-state{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;padding:3px 9px;border-radius:20px;flex-shrink:0;
+  background:rgba(196,208,255,.08);color:var(--mute2)}
+.det.is-clean .det-state{background:rgba(182,255,61,.14);color:var(--acid)}
+.det.is-warn .det-state{background:rgba(255,176,32,.14);color:var(--amber)}
+.det.is-signal .det-state{background:rgba(255,45,120,.14);color:var(--magenta)}
+
 .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--rm)}
-table.grid{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:11px;min-width:600px}
+table.grid{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:11px;min-width:520px}
 table.grid thead th{position:sticky;top:0;background:var(--surf2);text-align:right;padding:8px 10px;color:var(--mute2);
   font-weight:400;font-size:9px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid var(--line2);z-index:2}
 table.grid thead th:first-child{text-align:left}
 table.grid tbody td{padding:7px 10px;border-bottom:1px solid var(--line);color:var(--mute);white-space:nowrap;text-align:right}
 table.grid tbody td:first-child{text-align:left;color:var(--paper)}
-table.grid tbody tr{cursor:pointer}
-table.grid tbody tr:hover td{background:rgba(109,92,255,.08)}
-table.grid tbody tr.is-current td{background:rgba(182,255,61,.1)}
+table.grid tbody tr.is-flag td{background:rgba(255,45,120,.07)}
 table.grid .hi{color:var(--acid);font-weight:700}
 table.grid .lo{color:var(--magenta);font-weight:700}
 table.grid .mid{color:var(--amber);font-weight:700}
-table.grid .dim{color:var(--mute2)}
 .checks{display:grid;gap:7px;margin-top:12px}
 .check{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border-radius:var(--rs);border:1px solid var(--line);background:rgba(4,5,12,.5);font-size:12.5px}
 .check-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:6px;background:var(--mute2)}
@@ -376,12 +393,6 @@ select option{background:var(--surf);color:var(--paper)}
 .readout{border:1px solid var(--line);border-radius:var(--rs);padding:9px;background:rgba(4,5,12,.55);margin-top:10px}
 .readout-row{display:flex;justify-content:space-between;gap:8px;font-family:var(--mono);font-size:10px;color:var(--mute);padding:2px 0}
 .readout-row b{color:var(--acid)}
-.palette-strip{display:grid;grid-template-columns:repeat(16,1fr);gap:2px;margin-top:8px}
-.palette-strip i{aspect-ratio:1;border-radius:2px;display:block}
-.grade{display:flex;align-items:center;gap:8px;margin-top:9px;font-family:var(--mono);font-size:10px;color:var(--mute)}
-.grade-bar{flex:1;height:7px;border-radius:4px;background:rgba(196,208,255,.1);overflow:hidden;border:1px solid var(--line);position:relative}
-.grade-bar i{display:block;height:100%;border-radius:4px;transition:width .3s,background .3s}
-.grade b{color:var(--paper);min-width:74px;text-align:right}
 
 footer{position:relative;z-index:1;border-top:1px solid var(--line);margin:28px auto 0;padding:18px;max-width:1680px;
   display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:10.5px;color:var(--mute2)}
@@ -403,8 +414,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin:28px 
   .tabs button{padding:8px 11px;font-size:11px}.brand-txt small{display:none}nav{gap:9px;padding:0 11px}
   main{padding:calc(var(--nav) + 14px) 11px 60px}}
 @media(max-width:560px){.toggles,.pair{grid-template-columns:1fr 1fr}.deck-actions{grid-template-columns:1fr}
-  .brand-txt b{font-size:12px}.gallery{grid-template-columns:repeat(auto-fill,minmax(142px,1fr))}
-  .palette-strip{grid-template-columns:repeat(8,1fr)}}
+  .brand-txt b{font-size:12px}.gallery{grid-template-columns:repeat(auto-fill,minmax(142px,1fr))}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </head>
@@ -416,12 +426,12 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin:28px 
 <nav>
   <a class="brand" href="#" onclick="return false">
     <span class="brand-mark"><canvas id="brandCanvas" width="102" height="102"></canvas></span>
-    <span class="brand-txt"><b>АВАТАР 102</b><small>ИНДЕКСНЫЙ PNG · ФАЙЛ 41 616 Б</small></span>
+    <span class="brand-txt"><b>АВАТАР 102</b><small>ПИКСЕЛИ НЕ ТРОНУТЫ · ЧАНК avMs</small></span>
   </a>
   <div class="tabs" role="tablist" aria-label="Разделы">
-    <button id="tabWork" role="tab" aria-selected="true" aria-controls="panelWork">РАБОТА</button>
+    <button id="tabStudio" role="tab" aria-selected="true" aria-controls="panelStudio">СТУДИЯ</button>
     <button id="tabGallery" role="tab" aria-selected="false" aria-controls="panelGallery">КОЛЛЕКЦИЯ</button>
-    <button id="tabVerify" role="tab" aria-selected="false" aria-controls="panelVerify">ПРОВЕРКА</button>
+    <button id="tabForensic" role="tab" aria-selected="false" aria-controls="panelForensic">ФОРЕНЗИКА</button>
   </div>
   <button class="btn btn-sm" id="soundBtn" aria-pressed="true"><i class="snd-dot"></i><span id="soundLabel">Звук вкл</span></button>
 </nav>
@@ -429,14 +439,14 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin:28px 
 <main>
 <div class="shell">
 <div>
-  <section class="panel is-active" id="panelWork" role="tabpanel" aria-labelledby="tabWork">
+  <section class="panel is-active" id="panelStudio" role="tabpanel" aria-labelledby="tabStudio">
     <div class="canon">
-      <div class="canon-num">41 616</div>
+      <div class="canon-num">102 × 102</div>
       <div class="canon-txt">
-        <b>БАЙТ · РОВНО ОДИН ФАЙЛ 102×102</b>
-        <span>Индексный PNG: пиксели — фото, приватный чанк — сообщение. Палитра задаёт битовую глубину и место под строку.</span>
+        <b>ПИКСЕЛИ — ОБЫЧНОЕ ФОТО. СООБЩЕНИЕ — В ЧАНКЕ.</b>
+        <span>Никакого квантования палитры и никакого LSB. Кадр остаётся полноцветным, поэтому стегоанализ читает его как естественное изображение. Размер файла — естественный.</span>
       </div>
-      <div class="canon-tag" id="engineTag">ChaCha20 · PLTE</div>
+      <div class="canon-tag">ChaCha20 · CRC32</div>
     </div>
 
     <div class="duo">
@@ -454,7 +464,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin:28px 
           <button data-demo="city">Демо-город</button>
           <button data-demo="land">Демо-пейзаж</button>
         </div>
-        <textarea class="field" id="messageInput" spellcheck="false" placeholder="твоя строка — ляжет внутрь файла" style="margin-top:11px"></textarea>
+        <textarea class="field" id="messageInput" spellcheck="false" placeholder="твоя строка — ляжет в чанк файла" style="margin-top:11px"></textarea>
         <div class="meter">
           <div class="meter-lab" aria-live="polite">
             <span>строка <b id="msgBytes">0</b> Б</span>
@@ -474,7 +484,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin:28px 
         <div class="drop is-cyan" id="extractDrop" tabindex="0" role="button" aria-label="Загрузить аватар для извлечения">
           <span class="drop-ico">⬓</span>
           <span class="drop-title">ЗАГРУЗИТЬ АВАТАР</span>
-          <span class="drop-hint">PNG 41 616 Б · перетащи или нажми · пароль не нужен</span>
+          <span class="drop-hint">PNG с чанком avMs · пароль и оригинал не нужны</span>
         </div>
         <input type="file" id="extractInput" accept=".png,image/png" hidden>
         <div class="chips">
@@ -501,7 +511,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin:28px 
 
     <div class="card is-acid">
       <div class="card-head"><span class="card-no">3</span><span class="card-title">РЕЗУЛЬТАТ</span></div>
-      <div class="card-sub">один файл: снаружи фото, внутри сообщение · переключи вид справа сверху</div>
+      <div class="card-sub">один файл: пиксели фото и чанк сообщения · переключи вид справа сверху</div>
       <div class="stage">
         <div class="viewport" id="viewport">
           <canvas id="avatarCanvas" width="102" height="102"></canvas>
@@ -512,7 +522,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin:28px 
             <button id="viewAvatarBtn" class="is-on">АВАТАР</button>
             <button id="viewBytesBtn">БАЙТЫ</button>
           </div>
-          <div class="hud"><span id="hudDims">102 × 102</span><span id="hudBytes">—</span><span id="hudPal">—</span></div>
+          <div class="hud"><span id="hudDims">102 × 102</span><span id="hudBytes">—</span><span id="hudDepth">—</span></div>
         </div>
         <div>
           <div class="empty-note" id="resultEmpty">
@@ -521,38 +531,36 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin:28px 
           </div>
           <div id="resultBody" style="display:none">
             <div class="metrics">
-              <div class="metric is-cyan"><div class="metric-k">Файл</div><div class="metric-v" id="resFile">—</div><div class="metric-s">байт, ровно</div></div>
-              <div class="metric is-amber"><div class="metric-k">Фото</div><div class="metric-v" id="resPhoto">—</div><div class="metric-s" id="resPal">палитра</div></div>
-              <div class="metric is-acid"><div class="metric-k">Строка</div><div class="metric-v" id="resMsg">—</div><div class="metric-s" id="resShare">доля файла</div></div>
-              <div class="metric is-volt"><div class="metric-k">Энтропия</div><div class="metric-v" id="resEntropy">—</div><div class="metric-s">бит/байт сообщения</div></div>
+              <div class="metric is-amber"><div class="metric-k">Фото PNG</div><div class="metric-v" id="resPhoto">—</div><div class="metric-s" id="resPerPx">байт на пиксель</div></div>
+              <div class="metric is-cyan"><div class="metric-k">Чанк</div><div class="metric-v" id="resChunk">—</div><div class="metric-s" id="resMsg">строка</div></div>
+              <div class="metric is-acid"><div class="metric-k">Файл</div><div class="metric-v" id="resFile">—</div><div class="metric-s" id="resShare">доля сообщения</div></div>
+              <div class="metric is-volt"><div class="metric-k">Энтропия</div><div class="metric-v" id="resEntropy">—</div><div class="metric-s">бит/байт чанка</div></div>
             </div>
             <div class="actions">
-              <button class="btn btn-acid" id="downloadBtn">⬇ PNG 41 616 Б</button>
+              <button class="btn btn-acid" id="downloadBtn">⬇ PNG с сообщением</button>
               <button class="btn btn-cyan" id="verifyBtn">Проверить извлечение →</button>
               <button class="btn btn-amber" id="saveGalleryBtn">В коллекцию</button>
-              <button class="btn btn-volt" id="copyTextBtn">Копировать как текст</button>
+              <button class="btn btn-volt" id="downloadCleanBtn">⬇ PNG без сообщения</button>
               <button class="btn btn-mag" id="downloadBigBtn">⬇ ×6 просмотр</button>
             </div>
             <div class="verdict" id="resultVerdict" aria-live="polite"><i class="verdict-dot"></i><span>—</span></div>
 
             <div class="layoutbar">
-              <div class="layoutbar-head"><span>Раскладка файла</span><b id="layoutTotal">41 616 Б</b></div>
-              <div class="lbar" id="layoutBar">
-                <div class="lbar-seg sig" id="segSig"><span>PNG</span></div>
+              <div class="layoutbar-head"><span>Раскладка файла</span><b id="layoutTotal">—</b></div>
+              <div class="lbar">
                 <div class="lbar-seg photo" id="segPhoto"><span>фото</span></div>
                 <div class="lbar-seg msg" id="segMsg"><span>строка</span></div>
                 <div class="lbar-seg fill" id="segFill"><span>keystream</span></div>
               </div>
               <div class="lbar-legend">
-                <span><i style="background:#3a3f66"></i>структура PNG</span>
-                <span><i style="background:var(--amber)"></i>палитра + пиксели</span>
+                <span><i style="background:var(--amber)"></i>пиксели фото, не тронуты</span>
                 <span><i style="background:var(--cyan)"></i>сообщение</span>
-                <span><i style="background:var(--volt)"></i>добивка</span>
+                <span><i style="background:var(--volt)"></i>добивка до 100 %</span>
               </div>
             </div>
 
             <div class="hist">
-              <div class="hist-head"><span>Гистограмма байтов сообщения</span><b id="histLabel">—</b></div>
+              <div class="hist-head"><span>Гистограмма байтов чанка</span><b id="histLabel">—</b></div>
               <canvas id="histCanvas" width="512" height="74"></canvas>
             </div>
           </div>
@@ -591,26 +599,40 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin:28px 
     </div>
   </section>
 
-  <section class="panel" id="panelVerify" role="tabpanel" aria-labelledby="tabVerify">
+  <section class="panel" id="panelForensic" role="tabpanel" aria-labelledby="tabForensic">
     <div class="card">
-      <div class="card-head"><span class="card-no">✓</span><span class="card-title">ЁМКОСТЬ · ЗАМЕРЕНО</span></div>
-      <div class="card-sub">каждая строка — реальное кодирование текущего кадра · нажми, чтобы применить</div>
-      <div class="tablewrap"><table class="grid"><thead><tr>
-        <th>Палитра</th><th>Бит/px</th><th>Фото, Б</th><th>Под строку, Б</th><th>Доля</th><th>Качество</th>
-      </tr></thead><tbody id="capacityTable"></tbody></table></div>
-      <div class="actions">
-        <button class="btn btn-acid" id="runChecksBtn">⚡ Прогнать проверки</button>
-        <button class="btn btn-cyan" id="remeasureBtn">Перезамерить</button>
+      <div class="card-head"><span class="card-no">◈</span><span class="card-title">СТЕГОАНАЛИЗ ПИКСЕЛЕЙ</span></div>
+      <div class="card-sub">те же детекторы, что ловят LSB · запускаются на реальном кадре 102²</div>
+      <div class="actions" style="margin-top:0;margin-bottom:13px">
+        <button class="btn btn-acid" id="runForensicBtn">⚡ Прогнать детекторы</button>
+        <button class="btn btn-cyan" id="runChecksBtn">Проверки сборки</button>
         <button class="btn btn-volt" id="reportBtn">⬇ Отчёт CSV</button>
         <button class="btn btn-ghost" id="diagBtn">Диагностика</button>
       </div>
+      <div class="detectors" id="detectorList"></div>
+      <div class="verdict is-idle" id="forensicVerdict" aria-live="polite"><i class="verdict-dot"></i><span>Детекторы не запускались</span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="card-no">▤</span><span class="card-title">СТРУКТУРА ФАЙЛА</span></div>
+      <div class="card-sub">честно: чанк виден обходчику чанков · скрытность только статистическая</div>
+      <div class="tablewrap"><table class="grid"><thead><tr>
+        <th>Чанк</th><th>Байт</th><th>Доля</th><th>Статус</th>
+      </tr></thead><tbody id="chunkTable"></tbody></table></div>
+      <div class="verdict is-idle" id="structureVerdict"><i class="verdict-dot"></i><span>Собери файл, чтобы увидеть структуру</span></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><span class="card-no">✓</span><span class="card-title">ПРОВЕРКИ СБОРКИ</span></div>
+      <div class="card-sub">криптопримитивы, круг, детерминизм, финальный размер</div>
       <div class="checks" id="checkList"></div>
       <div class="verdict is-idle" id="checkVerdict" aria-live="polite"><i class="verdict-dot"></i><span>Проверки не запускались</span></div>
     </div>
+
     <div class="trio">
-      <div class="note is-amber" data-n="1"><h3>Индексный PNG</h3><p>Палитра <code>PLTE</code> и упакованные индексы по 1/2/4/8 бит. Не truecolor — поэтому палитра реально освобождает место.</p></div>
-      <div class="note is-cyan" data-n="2"><h3>Сообщение внутри</h3><p>Приватный чанк <code>avMs</code> того же файла. Пиксели не тронуты, CRC32 чанка проверяется.</p></div>
-      <div class="note is-acid" data-n="3"><h3>Качество — шкала</h3><p>Отклонение измеряется и показывается градацией, а не бинарным порогом. Ты сам выбираешь баланс.</p></div>
+      <div class="note is-amber" data-n="1"><h3>Почему чисто</h3><p>Палитра не режется, LSB не трогается. Кадр — <code>обычный полноцветный PNG</code>, поэтому χ², RS и тест серий читают его как фото.</p></div>
+      <div class="note is-cyan" data-n="2"><h3>Где сообщение</h3><p>Чанк <code>avMs</code> перед IEND, с CRC32. Пиксели вне чанка совпадают байт в байт с чистым PNG.</p></div>
+      <div class="note is-acid" data-n="3"><h3>Граница</h3><p>Статистика пикселей чистая. Но неизвестный чанк виден структурно — это <code>не скрытность</code>, а разделение слоёв.</p></div>
     </div>
   </section>
 </div>
@@ -619,27 +641,21 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin:28px 
   <div class="deck-head"><h3>Пульт</h3><button class="btn btn-sm btn-ghost" id="randomizeBtn">🎲</button></div>
 
   <div class="group">
-    <div class="group-lab">Палитра и место</div>
-    <div class="ctl"><div class="ctl-head"><label for="paletteRange">Цветов в фото</label><span class="ctl-val" id="paletteValue">16 · 4 бит</span></div>
-      <input type="range" id="paletteRange" min="0" max="7" step="1" value="3"></div>
-    <div class="palette-strip" id="paletteStrip" aria-hidden="true"></div>
-    <div class="ctl" style="margin-top:10px"><div class="ctl-head"><label for="workRes">Рабочее разрешение</label></div>
+    <div class="group-lab">Контейнер</div>
+    <div class="ctl"><div class="ctl-head"><label for="capRange">Ёмкость чанка</label><span class="ctl-val" id="capValue">8 КБ</span></div>
+      <input type="range" id="capRange" min="1" max="64" step="1" value="8"></div>
+    <div class="ctl"><div class="ctl-head"><label for="workRes">Рабочее разрешение</label></div>
       <select id="workRes"><option value="256">256 × 256</option><option value="512" selected>512 × 512</option><option value="1024">1024 × 1024</option><option value="2048">2048 × 2048</option></select></div>
     <div class="toggles">
-      <label class="toggle"><input type="checkbox" id="ditherToggle"><span class="toggle-sw"></span><span class="toggle-lab">Дизеринг</span></label>
-      <label class="toggle"><input type="checkbox" id="packToggle" checked><span class="toggle-sw"></span><span class="toggle-lab">Уплотнение</span></label>
-    </div>
-    <div class="toggles" style="margin-top:6px">
       <label class="toggle" style="grid-column:1/-1"><input type="checkbox" id="liveToggle" checked><span class="toggle-sw"></span><span class="toggle-lab">Живая сборка при вводе</span></label>
     </div>
     <div class="readout" aria-live="polite">
-      <div class="readout-row"><span>файл</span><b>41 616 Б</b></div>
-      <div class="readout-row"><span>фото</span><b id="readPhoto">—</b></div>
+      <div class="readout-row"><span>фото PNG</span><b id="readPhoto">—</b></div>
+      <div class="readout-row"><span>чанк</span><b id="readChunk">—</b></div>
       <div class="readout-row"><span>под строку</span><b id="readCap">—</b></div>
-      <div class="readout-row"><span>заполнение</span><b>100 %</b></div>
+      <div class="readout-row"><span>файл</span><b id="readFile">—</b></div>
     </div>
-    <div class="grade"><span>вид</span><span class="grade-bar"><i id="gradeBar"></i></span><b id="gradeLabel">—</b></div>
-    <p class="hint">Финал всегда 102×102. Рабочее разрешение влияет только на обработку до финала.</p>
+    <p class="hint">Финал всегда 102×102. Ёмкость чанка не влияет на пиксели — только на размер файла.</p>
   </div>
 
   <div class="group">
@@ -658,29 +674,32 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin:28px 
       <input type="range" id="satRange" min="0" max="200" step="2" value="100"></div>
     <div class="ctl"><div class="ctl-head"><label for="warmRange">Тепло</label><span class="ctl-val" id="warmValue">0</span></div>
       <input type="range" id="warmRange" min="-40" max="40" step="2" value="0"></div>
+    <div class="ctl"><div class="ctl-head"><label for="sharpRange">Резкость</label><span class="ctl-val" id="sharpValue">0</span></div>
+      <input type="range" id="sharpRange" min="0" max="100" step="5" value="0"></div>
   </div>
 
   <div class="group">
     <div class="group-lab">Вид и экспорт</div>
     <div class="ctl"><div class="ctl-head"><label for="shapeSelect">Маска превью</label></div>
       <select id="shapeSelect"><option value="round">Круг</option><option value="square">Квадрат</option></select></div>
-    <div class="ctl"><div class="ctl-head"><label for="glowRange">Свечение</label><span class="ctl-val" id="glowValue">24</span></div>
-      <input type="range" id="glowRange" min="0" max="100" step="1" value="24"></div>
-    <div class="ctl"><div class="ctl-head"><label for="grainRange">Зерно</label><span class="ctl-val" id="grainValue">10</span></div>
-      <input type="range" id="grainRange" min="0" max="100" step="1" value="10"></div>
+    <div class="ctl"><div class="ctl-head"><label for="glowRange">Свечение</label><span class="ctl-val" id="glowValue">20</span></div>
+      <input type="range" id="glowRange" min="0" max="100" step="1" value="20"></div>
+    <div class="ctl"><div class="ctl-head"><label for="grainRange">Зерно превью</label><span class="ctl-val" id="grainValue">0</span></div>
+      <input type="range" id="grainRange" min="0" max="100" step="1" value="0"></div>
     <div class="ctl"><div class="ctl-head"><label for="scaleRange">Копия просмотра</label><span class="ctl-val" id="scaleValue">×6</span></div>
       <input type="range" id="scaleRange" min="2" max="10" step="1" value="6"></div>
     <div class="readout">
       <div class="readout-row"><span>состояние</span><b id="stateReadout">ожидание</b></div>
       <div class="readout-row"><span>сборка</span><b id="timeReadout">— мс</b></div>
-      <div class="readout-row"><span>дефляция</span><b id="codecReadout">—</b></div>
+      <div class="readout-row"><span>байт/px</span><b id="bppReadout">—</b></div>
     </div>
+    <p class="hint">Зерно и свечение — только превью. В файл не попадают, статистику не меняют.</p>
   </div>
 
   <div class="deck-actions">
     <button class="btn btn-acid" id="deckBuildBtn" disabled>Собрать</button>
     <button class="btn btn-ghost" id="resetBtn">Сброс</button>
-    <button class="btn btn-cyan span2" id="deckDownloadBtn" disabled>⬇ PNG 41 616 Б</button>
+    <button class="btn btn-cyan span2" id="deckDownloadBtn" disabled>⬇ PNG с сообщением</button>
   </div>
 </aside>
 </div>
@@ -700,24 +719,24 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin:28px 
   </div>
 </aside>
 
-<footer><span>АВАТАР 102 · ИНДЕКСНЫЙ PNG · ФОТО СНАРУЖИ, СООБЩЕНИЕ ВНУТРИ</span><span id="footerStatus"></span></footer>
+<footer><span>АВАТАР 102 · ПИКСЕЛИ КАК У ФОТО · СООБЩЕНИЕ В ЧАНКЕ avMs</span><span id="footerStatus"></span></footer>
 <div id="toasts" aria-live="polite"></div>
 
 <script>
 (function(){
 "use strict";
 
-const FILE_SIZE=41616, SIDE=102, PIXELS=SIDE*SIDE, CHUNK='avMs', CHUNK_OH=12, HEADER=32;
-const PALETTES=[2,4,8,16,32,64,128,256];
+const SIDE=102, PIXELS=SIDE*SIDE, CHUNK='avMs', CHUNK_OH=12, HEADER=32;
 
 const Diagnostics={
   buf:[],
-  log(e,where){this.buf.push({t:new Date().toISOString(),w:String(where||''),m:String(e&&e.message||e),s:String(e&&e.stack||'').slice(0,700)});if(this.buf.length>50)this.buf.shift();},
+  log(e,w){this.buf.push({t:new Date().toISOString(),w:String(w||''),m:String(e&&e.message||e),s:String(e&&e.stack||'').slice(0,700)});if(this.buf.length>50)this.buf.shift();},
   text(){return this.buf.map(e=>`[${e.t}] ${e.w}: ${e.m}\n${e.s}`).join('\n\n')||'ошибок не зафиксировано';}
 };
 const Dom={
   get:id=>document.getElementById(id),
   text(id,v){const e=this.get(id);if(e&&e.textContent!==String(v))e.textContent=String(v);},
+  html(id,v){const e=this.get(id);if(e)e.innerHTML=v;},
   value(id,v){const e=this.get(id);if(e)e.value=v;},
   read(id,f){const e=this.get(id);return e?e.value:(f??'');},
   disabled(id,s){const e=this.get(id);if(e)e.disabled=!!s;},
@@ -734,7 +753,6 @@ const concat=(...a)=>{let n=0;for(const x of a)n+=x.length;const o=new Uint8Arra
 const enc=s=>window.TextEncoder?new TextEncoder().encode(String(s||'')):(()=>{const a=[],t=String(s||'');for(let i=0;i<t.length;i++){const c=t.charCodeAt(i);if(c<128)a.push(c);else if(c<2048)a.push(192|(c>>6),128|(c&63));else a.push(224|(c>>12),128|((c>>6)&63),128|(c&63));}return new Uint8Array(a);})();
 const dec=b=>{try{return new TextDecoder('utf-8',{fatal:true}).decode(b);}catch(e){try{return new TextDecoder('utf-8').decode(b);}catch(x){let s='';for(let i=0;i<b.length;i++)s+=String.fromCharCode(b[i]);return s;}}};
 const fp=s=>{let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0;}return h.toString(16).padStart(8,'0').toUpperCase();};
-const fpBytes=b=>{let h=0x811c9dc5;for(let i=0;i<b.length;i++){h^=b[i];h=Math.imul(h,0x01000193)>>>0;}return h>>>0;};
 
 const Toast={
   show(msg,kind,action){
@@ -751,7 +769,6 @@ const Toast={
   }
 };
 
-/* ── SHA-256 / CRC32 / Adler32 ── */
 const Hash=(()=>{
   const K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
   0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
@@ -794,11 +811,9 @@ const Hash=(()=>{
   }
   const CT=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?(0xEDB88320^(c>>>1)):(c>>>1);t[n]=c>>>0;}return t;})();
   function crc32(b){let c=0xFFFFFFFF;for(let i=0;i<b.length;i++)c=CT[(c^b[i])&255]^(c>>>8);return (c^0xFFFFFFFF)>>>0;}
-  function adler32(b){let a=1,d=0;for(let i=0;i<b.length;i++){a=(a+b[i])%65521;d=(d+a)%65521;}return ((d<<16)|a)>>>0;}
-  return {sha256,crc32,adler32};
+  return {sha256,crc32};
 })();
 
-/* ── ChaCha20 RFC 8439 ── */
 const ChaCha=(()=>{
   const rotl=(v,c)=>((v<<c)|(v>>>(32-c)))>>>0;
   function block(key,counter,nonce){
@@ -835,70 +850,36 @@ const ChaCha=(()=>{
   return {block,stream};
 })();
 
-/* ── Zlib: CompressionStream + stored fallback ── */
-const Zlib=(()=>{
-  let mode='—';
-  function stored(data){
-    const blocks=Math.ceil(data.length/65535)||1;
-    const out=new Uint8Array(2+data.length+blocks*5+4);
-    let p=0;
-    out[p++]=0x78;out[p++]=0x01;
-    for(let i=0;i<blocks;i++){
-      const start=i*65535,len=Math.min(65535,data.length-start);
-      out[p++]=(i===blocks-1)?1:0;
-      out[p++]=len&255;out[p++]=(len>>>8)&255;
-      out[p++]=(~len)&255;out[p++]=((~len)>>>8)&255;
-      out.set(data.subarray(start,start+len),p);p+=len;
-    }
-    const a=Hash.adler32(data);
-    out[p++]=(a>>>24)&255;out[p++]=(a>>>16)&255;out[p++]=(a>>>8)&255;out[p++]=a&255;
-    return out.subarray(0,p);
+const Gamma=(()=>{
+  function lnGamma(x){
+    const c=[76.18009172947146,-86.50532032941677,24.01409824083091,-1.231739572450155,0.1208650973866179e-2,-0.5395239384953e-5];
+    let y=x,tmp=x+5.5;tmp-=(x+0.5)*Math.log(tmp);
+    let ser=1.000000000190015;
+    for(let j=0;j<6;j++)ser+=c[j]/++y;
+    return -tmp+Math.log(2.5066282746310005*ser/x);
   }
-  async function deflate(data){
-    if(typeof CompressionStream!=='undefined'){
-      try{
-        const cs=new CompressionStream('deflate');
-        const stream=new Blob([data]).stream().pipeThrough(cs);
-        const buf=await new Response(stream).arrayBuffer();
-        mode='CompressionStream';
-        return new Uint8Array(buf);
-      }catch(e){Diagnostics.log(e,'deflate');}
+  function q(a,x){
+    if(x<=0)return 1;
+    if(x<a+1){
+      let ap=a,sum=1/a,del=sum;
+      for(let n=0;n<600;n++){ap++;del*=x/ap;sum+=del;if(Math.abs(del)<Math.abs(sum)*1e-14)break;}
+      return clamp(1-sum*Math.exp(-x+a*Math.log(x)-lnGamma(a)),0,1);
     }
-    mode='stored';
-    return stored(data);
+    let b=x+1-a,c=1e300,d=1/b,h=d;
+    for(let i=1;i<600;i++){
+      const an=-i*(i-a);b+=2;d=an*d+b;
+      if(Math.abs(d)<1e-300)d=1e-300;
+      c=b+an/c;if(Math.abs(c)<1e-300)c=1e-300;
+      d=1/d;const del=d*c;h*=del;
+      if(Math.abs(del-1)<1e-14)break;
+    }
+    return clamp(Math.exp(-x+a*Math.log(x)-lnGamma(a))*h,0,1);
   }
-  return {deflate,get mode(){return mode;}};
+  return {q};
 })();
 
-/* ── Индексный PNG-энкодер ── */
-const PngEnc=(()=>{
+const Png=(()=>{
   const SIG=new Uint8Array([0x89,0x50,0x4E,0x47,0x0D,0x0A,0x1A,0x0A]);
-  function depthFor(count){return count<=2?1:count<=4?2:count<=16?4:8;}
-  function packRow(indices,rowStart,width,depth){
-    const bytes=Math.ceil(width*depth/8);
-    const out=new Uint8Array(bytes);
-    if(depth===8){for(let x=0;x<width;x++)out[x]=indices[rowStart+x];return out;}
-    const per=8/depth,mask=(1<<depth)-1;
-    for(let x=0;x<width;x++){
-      const v=indices[rowStart+x]&mask;
-      const byteIdx=Math.floor(x/per);
-      const shift=8-depth*(x%per+1);
-      out[byteIdx]|=v<<shift;
-    }
-    return out;
-  }
-  function scanlines(indices,width,height,depth,filter){
-    const rowBytes=Math.ceil(width*depth/8);
-    const out=new Uint8Array(height*(rowBytes+1));
-    let p=0;
-    for(let y=0;y<height;y++){
-      out[p++]=filter;
-      const row=packRow(indices,y*width,width,depth);
-      if(filter===1){for(let i=rowBytes-1;i>0;i--)row[i]=(row[i]-row[i-1])&255;}
-      out.set(row,p);p+=rowBytes;
-    }
-    return out;
-  }
   function chunk(type,data){
     const out=new Uint8Array(12+data.length);
     const dv=new DataView(out.buffer);
@@ -908,31 +889,8 @@ const PngEnc=(()=>{
     dv.setUint32(8+data.length,Hash.crc32(out.subarray(4,8+data.length)),false);
     return out;
   }
-  async function encode(indices,palette,width,height,tryFilters){
-    const depth=depthFor(palette.length);
-    const ihdr=new Uint8Array(13);
-    const iv=new DataView(ihdr.buffer);
-    iv.setUint32(0,width,false);iv.setUint32(4,height,false);
-    ihdr[8]=depth;ihdr[9]=3;ihdr[10]=0;ihdr[11]=0;ihdr[12]=0;
-    const plte=new Uint8Array(palette.length*3);
-    palette.forEach((c,i)=>{plte[i*3]=c[0];plte[i*3+1]=c[1];plte[i*3+2]=c[2];});
-    const filters=tryFilters?[0,1]:[0];
-    let best=null;
-    for(const f of filters){
-      const raw=scanlines(indices,width,height,depth,f);
-      const z=await Zlib.deflate(raw);
-      if(!best||z.length<best.length)best=z;
-    }
-    const file=concat(SIG,chunk('IHDR',ihdr),chunk('PLTE',plte),chunk('IDAT',best),chunk('IEND',new Uint8Array(0)));
-    return {file,depth,idatLen:best.length,plteLen:plte.length};
-  }
-  return {encode,depthFor,chunk,SIG};
-})();
-
-/* ── PNG разбор ── */
-const PngRead=(()=>{
   function parse(bytes){
-    for(let i=0;i<8;i++)if(bytes[i]!==PngEnc.SIG[i])return null;
+    for(let i=0;i<8;i++)if(bytes[i]!==SIG[i])return null;
     const chunks=[];let p=8;
     const dv=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
     while(p+8<=bytes.length){
@@ -950,125 +908,42 @@ const PngRead=(()=>{
     if(!chunks)return null;
     const iend=chunks.find(c=>c.type==='IEND');
     if(!iend)return null;
-    return concat(base.subarray(0,iend.start),PngEnc.chunk(CHUNK,data),base.subarray(iend.start));
+    return concat(base.subarray(0,iend.start),chunk(CHUNK,data),base.subarray(iend.start));
   }
   function extract(bytes){
     const chunks=parse(bytes);
     if(!chunks)return {error:'это не PNG'};
     const t=chunks.find(c=>c.type===CHUNK);
-    if(!t)return {error:'в файле нет чанка сообщения — это обычный PNG'};
+    if(!t)return {error:'в файле нет чанка avMs — это обычный PNG'};
     const dv=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
     const stored=dv.getUint32(t.start+8+t.len,false);
     const calc=Hash.crc32(bytes.subarray(t.start+4,t.start+8+t.len));
     if(stored!==calc)return {error:'CRC32 чанка не совпал — файл повреждён'};
     const base=concat(bytes.subarray(0,t.start),bytes.subarray(t.start+12+t.len));
-    const ihdr=chunks.find(c=>c.type==='IHDR');
-    const plte=chunks.find(c=>c.type==='PLTE');
-    const idat=chunks.find(c=>c.type==='IDAT');
-    return {data:t.data,base,chunks,
-      depth:ihdr?ihdr.data[8]:0,
-      colors:plte?plte.data.length/3:0,
-      idatLen:idat?idat.len:0,
-      plteLen:plte?plte.len:0};
+    return {data:t.data,base,chunks};
   }
-  return {parse,inject,extract};
+  return {parse,inject,extract,chunk};
 })();
 
-/* ── Квантование ── */
-const Quantize=(()=>{
-  function medianCut(rgba,count){
-    const n=rgba.length/4;
-    let boxes=[{idx:Array.from({length:n},(_,i)=>i)}];
-    const stat=b=>{
-      const mn=[255,255,255],mx=[0,0,0];
-      for(const i of b.idx){const o=i*4;for(let c=0;c<3;c++){const v=rgba[o+c];if(v<mn[c])mn[c]=v;if(v>mx[c])mx[c]=v;}}
-      b.range=Math.max(mx[0]-mn[0],mx[1]-mn[1],mx[2]-mn[2]);
-      b.ch=(b.range===mx[0]-mn[0])?0:(b.range===mx[1]-mn[1]?1:2);
-      b.score=b.range*Math.sqrt(b.idx.length);
-      return b;
-    };
-    boxes.forEach(stat);
-    while(boxes.length<count){
-      let bi=-1,best=-1;
-      for(let i=0;i<boxes.length;i++)if(boxes[i].idx.length>1&&boxes[i].score>best){best=boxes[i].score;bi=i;}
-      if(bi<0)break;
-      const b=boxes.splice(bi,1)[0],ch=b.ch;
-      b.idx.sort((x,y)=>rgba[x*4+ch]-rgba[y*4+ch]);
-      const m=b.idx.length>>1;
-      boxes.push(stat({idx:b.idx.slice(0,m)}),stat({idx:b.idx.slice(m)}));
-    }
-    const pal=[],map=new Uint8Array(n);
-    boxes.forEach(b=>{
-      if(!b.idx.length)return;
-      const s=[0,0,0];
-      for(const i of b.idx){const o=i*4;s[0]+=rgba[o];s[1]+=rgba[o+1];s[2]+=rgba[o+2];}
-      const L=pal.length;
-      pal.push([Math.round(s[0]/b.idx.length),Math.round(s[1]/b.idx.length),Math.round(s[2]/b.idx.length)]);
-      for(const i of b.idx)map[i]=L;
-    });
-    if(!pal.length)pal.push([0,0,0]);
-    return {pal,map};
-  }
-  function apply(rgba,pal,map,dither){
-    const out=new Uint8ClampedArray(rgba.length);
-    const indices=new Uint8Array(map.length);
-    if(!dither){
-      for(let i=0;i<map.length;i++){
-        const L=map[i],c=pal[L]||pal[0],o=i*4;
-        out[o]=c[0];out[o+1]=c[1];out[o+2]=c[2];out[o+3]=255;
-        indices[i]=L;
-      }
-      return {out,indices};
-    }
-    const w=SIDE,h=SIDE,err=new Float32Array(w*h*3);
-    const nearest=(r,g,b)=>{
-      let best=1e18,bi=0;
-      for(let i=0;i<pal.length;i++){
-        const p=pal[i],dr=r-p[0],dg=g-p[1],db=b-p[2];
-        const d=dr*dr+dg*dg+db*db;
-        if(d<best){best=d;bi=i;}
-      }
-      return bi;
-    };
-    for(let y=0;y<h;y++)for(let x=0;x<w;x++){
-      const i=y*w+x,o=i*4,e=i*3;
-      const r=clamp(rgba[o]+err[e],0,255),g=clamp(rgba[o+1]+err[e+1],0,255),b=clamp(rgba[o+2]+err[e+2],0,255);
-      const L=nearest(r,g,b),c=pal[L];
-      out[o]=c[0];out[o+1]=c[1];out[o+2]=c[2];out[o+3]=255;
-      indices[i]=L;
-      const dr=r-c[0],dg=g-c[1],db=b-c[2];
-      const push=(dx,dy,f)=>{
-        const nx=x+dx,ny=y+dy;
-        if(nx<0||ny<0||nx>=w||ny>=h)return;
-        const ne=(ny*w+nx)*3;
-        err[ne]+=dr*f;err[ne+1]+=dg*f;err[ne+2]+=db*f;
-      };
-      push(1,0,7/16);push(-1,1,3/16);push(0,1,5/16);push(1,1,1/16);
-    }
-    return {out,indices};
-  }
-  return {medianCut,apply};
-})();
-
-/* ── Контейнер сообщения ── */
 const Container=(()=>{
-  function build(message,base,chunkLen){
-    const msg=enc(message),bodyLen=chunkLen-HEADER;
+  function build(message,base,bodyLen){
+    const msg=enc(message);
     if(bodyLen<msg.length)return {error:'не влезает',need:msg.length-bodyLen};
     const nonce=Hash.sha256(concat(msg,base)).subarray(0,12);
     const key=Hash.sha256(concat(nonce,base));
     const ks=ChaCha.stream(key,nonce,bodyLen,0);
+    const chunkLen=HEADER+bodyLen;
     const data=new Uint8Array(chunkLen);
     data[0]=0x41;data[1]=0x56;data[2]=0x4D;data[3]=0x31;
     const dv=new DataView(data.buffer);
     dv.setUint32(4,msg.length,false);
     data.set(nonce,8);
     dv.setUint32(20,Hash.crc32(msg),false);
-    dv.setUint32(24,State.actualColors,false);
-    dv.setUint32(28,State.depth,false);
+    dv.setUint32(24,bodyLen,false);
+    dv.setUint32(28,0,false);
     for(let i=0;i<msg.length;i++)data[HEADER+i]=msg[i]^ks[i];
     for(let i=msg.length;i<bodyLen;i++)data[HEADER+i]=ks[i];
-    return {data,msgLen:msg.length,nonce,crc:Hash.crc32(msg),bodyLen,ks};
+    return {data,msgLen:msg.length,bodyLen,crc:Hash.crc32(msg),nonce};
   }
   function parse(data,base){
     if(data.length<HEADER)return {error:'чанк слишком мал'};
@@ -1077,8 +952,6 @@ const Container=(()=>{
     const msgLen=dv.getUint32(4,false);
     const nonce=data.subarray(8,20);
     const crc=dv.getUint32(20,false);
-    const colors=dv.getUint32(24,false);
-    const depth=dv.getUint32(28,false);
     const bodyLen=data.length-HEADER;
     if(msgLen>bodyLen)return {error:'длина сообщения повреждена'};
     const key=Hash.sha256(concat(nonce,base));
@@ -1088,12 +961,11 @@ const Container=(()=>{
     if(Hash.crc32(msg)!==crc)return {error:'CRC32 сообщения не совпал'};
     let tailOk=true;
     for(let i=msgLen;i<bodyLen;i++)if(data[HEADER+i]!==ks[i]){tailOk=false;break;}
-    return {text:dec(msg),msgLen,crc,colors,depth,bodyLen,tailOk};
+    return {text:dec(msg),msgLen,bodyLen,crc,tailOk};
   }
   return {build,parse};
 })();
 
-/* ── Фото ── */
 const Photo=(()=>{
   const work=document.createElement('canvas');
   const wctx=work.getContext('2d',{willReadFrequently:true});
@@ -1102,19 +974,19 @@ const Photo=(()=>{
   const demos=new Map();
   function demo(kind){
     if(demos.has(kind))return demos.get(kind);
-    const s=560,c=document.createElement('canvas');c.width=c.height=s;
+    const s=640,c=document.createElement('canvas');c.width=c.height=s;
     const x=c.getContext('2d');
     if(kind==='city'){
       const g=x.createLinearGradient(0,0,0,s);
       g.addColorStop(0,'#16224a');g.addColorStop(.42,'#6b3f7a');g.addColorStop(.74,'#e0733f');g.addColorStop(1,'#ffb020');
       x.fillStyle=g;x.fillRect(0,0,s,s);
-      const sun=x.createRadialGradient(s*.72,s*.3,4,s*.72,s*.3,90);
+      const sun=x.createRadialGradient(s*.72,s*.3,4,s*.72,s*.3,100);
       sun.addColorStop(0,'rgba(255,246,214,.98)');sun.addColorStop(1,'rgba(255,200,120,0)');
       x.fillStyle=sun;x.fillRect(0,0,s,s);
       let sd=98765;
-      for(let i=0;i<26;i++){
+      for(let i=0;i<28;i++){
         sd=(Math.imul(sd,1664525)+1013904223)>>>0;
-        const bw=16+(sd>>>16)%42,bh=70+((sd>>>8)%230),bx=(i/26)*s-8;
+        const bw=16+(sd>>>16)%44,bh=80+((sd>>>8)%250),bx=(i/28)*s-8;
         x.fillStyle='rgba(8,10,24,'+(.6+((sd>>>4)%32)/100)+')';x.fillRect(bx,s-bh,bw,bh);
         for(let wy=s-bh+9;wy<s-10;wy+=14)for(let wx=bx+4;wx<bx+bw-6;wx+=10){
           sd=(Math.imul(sd,1664525)+1013904223)>>>0;
@@ -1125,12 +997,12 @@ const Photo=(()=>{
       const sky=x.createLinearGradient(0,0,0,s*.62);
       sky.addColorStop(0,'#1d3a6b');sky.addColorStop(.55,'#7fa8d8');sky.addColorStop(1,'#f2d6a8');
       x.fillStyle=sky;x.fillRect(0,0,s,s*.62);
-      const sun=x.createRadialGradient(s*.3,s*.42,6,s*.3,s*.42,110);
+      const sun=x.createRadialGradient(s*.3,s*.42,6,s*.3,s*.42,120);
       sun.addColorStop(0,'rgba(255,250,225,.95)');sun.addColorStop(1,'rgba(255,220,160,0)');
       x.fillStyle=sun;x.fillRect(0,0,s,s);
       ['#3d4f6b','#2c3a52','#1d2739'].forEach((col,m)=>{
         x.fillStyle=col;x.beginPath();x.moveTo(0,s*(.5+m*.06));
-        for(let px=0;px<=s;px+=18)x.lineTo(px,s*(.5+m*.06)-Math.sin(px/(66+m*28)+m)*34-Math.sin(px/21+m*2)*11);
+        for(let px=0;px<=s;px+=16)x.lineTo(px,s*(.5+m*.06)-Math.sin(px/(66+m*28)+m)*36-Math.sin(px/21+m*2)*12);
         x.lineTo(s,s);x.lineTo(0,s);x.closePath();x.fill();
       });
       const gr=x.createLinearGradient(0,s*.68,0,s);
@@ -1196,6 +1068,17 @@ const Photo=(()=>{
       r+=wm;b-=wm;g+=wm*.18;
       d[i]=clamp(r,0,255);d[i+1]=clamp(g,0,255);d[i+2]=clamp(b,0,255);d[i+3]=255;
     }
+    if(st.sharp>0){
+      const src=new Uint8ClampedArray(d),amt=st.sharp/100;
+      for(let y=1;y<SIDE-1;y++)for(let x=1;x<SIDE-1;x++){
+        const i=(y*SIDE+x)*4;
+        for(let c=0;c<3;c++){
+          const ctr=src[i+c];
+          const nb=src[i-4+c]+src[i+4+c]+src[i-SIDE*4+c]+src[i+SIDE*4+c];
+          d[i+c]=clamp(ctr+(ctr*4-nb)*amt*.22,0,255);
+        }
+      }
+    }
     return new Uint8Array(d);
   }
   function canvasOf(rgba){
@@ -1221,7 +1104,89 @@ const Photo=(()=>{
   return {demo,load,frame,canvasOf,blobOf};
 })();
 
-/* ── Анализ ── */
+const Forensic=(()=>{
+  function channel(rgba,c){
+    const out=new Uint8Array(PIXELS);
+    for(let i=0;i<PIXELS;i++)out[i]=rgba[i*4+c];
+    return out;
+  }
+  function chiPOV(ch){
+    const hist=new Uint32Array(256);
+    for(let i=0;i<ch.length;i++)hist[ch[i]]++;
+    let chi=0,df=0;
+    for(let i=0;i<128;i++){
+      const a=hist[2*i],b=hist[2*i+1],e=(a+b)/2;
+      if(e<5)continue;
+      chi+=((a-e)*(a-e))/e+((b-e)*(b-e))/e;
+      df++;
+    }
+    const p=df>0?Gamma.q(df/2,chi/2):1;
+    return {chi,df,ratio:df?chi/df:0,p};
+  }
+  function runsTest(ch){
+    const n=ch.length;
+    let ones=0,runs=1;
+    let prev=ch[0]&1;
+    if(prev)ones++;
+    for(let i=1;i<n;i++){
+      const b=ch[i]&1;
+      if(b)ones++;
+      if(b!==prev)runs++;
+      prev=b;
+    }
+    const zeros=n-ones;
+    if(!ones||!zeros)return {z:0,runs,expected:n};
+    const E=2*ones*zeros/n+1;
+    const V=(2*ones*zeros*(2*ones*zeros-n))/(n*n*(n-1));
+    const z=V>0?(runs-E)/Math.sqrt(V):0;
+    let H=0;
+    const p1=ones/n,p0=zeros/n;
+    if(p1>0)H-=p1*Math.log2(p1);
+    if(p0>0)H-=p0*Math.log2(p0);
+    return {z,runs,expected:E,entropy:H};
+  }
+  function rsAsymmetry(ch){
+    const M=[0,1,1,0];
+    const disc=g=>Math.abs(g[1]-g[0])+Math.abs(g[2]-g[1])+Math.abs(g[3]-g[2]);
+    let R=0,S=0,N=0;
+    for(let y=0;y<SIDE;y++){
+      for(let x=0;x+3<SIDE;x+=4){
+        const g=[ch[y*SIDE+x],ch[y*SIDE+x+1],ch[y*SIDE+x+2],ch[y*SIDE+x+3]];
+        const d0=disc(g);
+        const gf=g.map((v,i)=>M[i]?v^1:v);
+        const d1=disc(gf);
+        N++;
+        if(d1>d0)R++;else if(d1<d0)S++;
+      }
+    }
+    const asym=(R+S)>0?(R-S)/(R+S):0;
+    return {R,S,N,asym};
+  }
+  function lsbResidual(ch){
+    let sum=0,sumL=0,sumR=0,sumLL=0,sumRR=0,n=0;
+    for(let y=1;y<SIDE-1;y++)for(let x=1;x<SIDE-1;x++){
+      const i=y*SIDE+x;
+      const pred=(ch[i-1]+ch[i+1]+ch[i-SIDE]+ch[i+SIDE])/4;
+      const res=ch[i]-pred;
+      const lsb=ch[i]&1;
+      sum+=lsb*res;sumL+=lsb;sumR+=res;sumLL+=lsb*lsb;sumRR+=res*res;n++;
+    }
+    const num=n*sum-sumL*sumR;
+    const den=Math.sqrt(Math.max(0,(n*sumLL-sumL*sumL)*(n*sumRR-sumR*sumR)));
+    return {corr:den>0?num/den:0,n};
+  }
+  function run(rgba){
+    const out=[];
+    for(let c=0;c<3;c++){
+      const name=['R','G','B'][c];
+      const ch=channel(rgba,c);
+      out.push({name,chi:chiPOV(ch),runs:runsTest(ch),rs:rsAsymmetry(ch),res:lsbResidual(ch)});
+    }
+    return out;
+  }
+  return {run};
+})();
+
 const Analysis=(()=>{
   function entropy(bytes){
     const hist=new Uint32Array(256);
@@ -1238,14 +1203,15 @@ const Analysis=(()=>{
     return [a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f];
   }
   function byteMap(canvas,bytes){
-    const side=204;
-    canvas.width=canvas.height=side;
-    const x=canvas.getContext('2d'),id=x.createImageData(side,side);
-    for(let i=0;i<side*side;i++){
+    const cols=256,rows=Math.ceil(bytes.length/cols);
+    canvas.width=cols;canvas.height=rows;
+    const x=canvas.getContext('2d'),id=x.createImageData(cols,rows);
+    for(let i=0;i<cols*rows;i++){
       const v=bytes[i]!==undefined?bytes[i]:0,c=ramp(v/255),o=i*4;
       id.data[o]=c[0];id.data[o+1]=c[1];id.data[o+2]=c[2];id.data[o+3]=255;
     }
     x.putImageData(id,0,0);
+    return {cols,rows};
   }
   function histogram(canvas,hist){
     const w=canvas.width,h=canvas.height,x=canvas.getContext('2d');
@@ -1265,25 +1231,7 @@ const Analysis=(()=>{
     x.setLineDash([4,4]);x.strokeStyle='rgba(182,255,61,.55)';x.lineWidth=1;
     x.beginPath();x.moveTo(0,ay);x.lineTo(w,ay);x.stroke();x.setLineDash([]);
   }
-  function deviation(a,b){
-    const per=[];let sum=0,max=0;
-    for(let i=0;i<a.length;i+=4){
-      let px=0;
-      for(let c=0;c<3;c++){const d=Math.abs(a[i+c]-b[i+c]);sum+=d;if(d>max)max=d;px+=d;}
-      per.push(px/3);
-    }
-    per.sort((x,y)=>x-y);
-    const p99=per[Math.min(per.length-1,Math.floor(per.length*.99))]||0;
-    return {mean:sum/(PIXELS*3),max,p99};
-  }
-  function grade(dev){
-    if(dev.mean<=1.5&&dev.p99<=6)return {label:'точно',score:1,color:'var(--acid)'};
-    if(dev.mean<=4&&dev.p99<=16)return {label:'очень близко',score:.82,color:'var(--acid)'};
-    if(dev.mean<=8&&dev.p99<=32)return {label:'мягко',score:.6,color:'var(--cyan)'};
-    if(dev.mean<=16)return {label:'плакатно',score:.38,color:'var(--amber)'};
-    return {label:'графика',score:.18,color:'var(--magenta)'};
-  }
-  return {entropy,byteMap,histogram,deviation,grade,ramp};
+  return {entropy,byteMap,histogram,ramp};
 })();
 
 const Store={
@@ -1325,11 +1273,11 @@ const Sound=(()=>{
   };
 })();
 
-const SET_KEY='av102.set.v5';
-const DEFAULTS={palIdx:3,workRes:512,dither:false,pack:true,live:true,crop:1,offsetX:50,offsetY:50,
-  brightness:100,contrast:100,saturation:100,warm:0,shape:'round',glow:24,grain:10,scale:6};
+const SET_KEY='av102.clean.v1';
+const DEFAULTS={capKB:8,workRes:512,live:true,crop:1,offsetX:50,offsetY:50,
+  brightness:100,contrast:100,saturation:100,warm:0,sharp:0,shape:'round',glow:20,grain:0,scale:6};
 const Settings=Object.assign({},DEFAULTS,Store.read(SET_KEY,{}));
-Settings.palIdx=clamp(parseInt(Settings.palIdx,10),0,7);if(!isFinite(Settings.palIdx))Settings.palIdx=3;
+Settings.capKB=clamp(parseInt(Settings.capKB,10)||8,1,64);
 Settings.workRes=[256,512,1024,2048].includes(+Settings.workRes)?+Settings.workRes:512;
 Settings.crop=clamp(parseFloat(Settings.crop)||1,1,3);
 Settings.offsetX=clamp(parseInt(Settings.offsetX,10),0,100);if(!isFinite(Settings.offsetX))Settings.offsetX=50;
@@ -1338,56 +1286,53 @@ Settings.brightness=clamp(parseInt(Settings.brightness,10)||100,50,160);
 Settings.contrast=clamp(parseInt(Settings.contrast,10)||100,50,180);
 Settings.saturation=clamp(parseInt(Settings.saturation,10),0,200);if(!isFinite(Settings.saturation))Settings.saturation=100;
 Settings.warm=clamp(parseInt(Settings.warm,10)||0,-40,40);
-Settings.glow=clamp(parseInt(Settings.glow,10),0,100);if(!isFinite(Settings.glow))Settings.glow=24;
-Settings.grain=clamp(parseInt(Settings.grain,10),0,100);if(!isFinite(Settings.grain))Settings.grain=10;
+Settings.sharp=clamp(parseInt(Settings.sharp,10)||0,0,100);
+Settings.glow=clamp(parseInt(Settings.glow,10),0,100);if(!isFinite(Settings.glow))Settings.glow=20;
+Settings.grain=clamp(parseInt(Settings.grain,10),0,100);if(!isFinite(Settings.grain))Settings.grain=0;
 Settings.scale=clamp(parseInt(Settings.scale,10)||6,2,10);
 if(!['round','square'].includes(Settings.shape))Settings.shape='round';
 const saveSettings=()=>Store.write(SET_KEY,Settings);
-const paletteCount=()=>PALETTES[Settings.palIdx];
 
 const State={
   source:null,sourceName:'',sourceDims:'',hasSource:false,
-  frame:null,frameSig:0,quantized:null,indices:null,palColors:[],actualColors:0,depth:4,
-  base:null,baseSize:0,idatLen:0,plteLen:0,
-  file:null,fileBlob:null,chunkLen:0,msgLen:0,capacity:0,
+  frame:null,pixels:null,
+  base:null,baseSize:0,cleanBlob:null,
+  file:null,fileBlob:null,chunkLen:0,bodyLen:0,msgLen:0,capacity:0,
   entropyBits:0,hist:new Uint32Array(256),
-  dev:{mean:0,max:0,p99:0},gradeInfo:{label:'—',score:0,color:'var(--mute2)'},
   built:false,elapsed:0,fingerprint:'',view:'avatar',
-  levels:[],levelsSig:0,levelsBusy:false,
+  forensic:null,byteMapDims:null,
   extractFile:null,extractName:'',extractResult:null
 };
 
-const GAL_KEY='av102.gal.v5',VIEW_KEY='av102.view.v5';
+const GAL_KEY='av102.clean.gal',VIEW_KEY='av102.clean.view';
 const Gallery=(()=>{
   const seed=()=>{const t=Date.now();return [
-    {text:'мой секретный ключ 2026',name:'Первый ключ',demo:'face',palIdx:3,t:t-6e8},
-    {text:'привет мир',name:'Короткая фраза',demo:'land',palIdx:5,t:t-5e8},
-    {text:'https://example.com/s',name:'Ссылка',demo:'city',palIdx:4,t:t-4e8},
-    {text:'пароль 7hK-2mQ',name:'Пароль',demo:'face',palIdx:2,t:t-3e8},
-    {text:'заметка о лете и море',name:'Заметка',demo:'land',palIdx:3,t:t-2e8},
-    {text:'∞',name:'Один символ',demo:'city',palIdx:1,t:t-1e8}
+    {text:'мой секретный ключ 2026',name:'Первый ключ',demo:'face',capKB:8,t:t-6e8},
+    {text:'привет мир',name:'Короткая фраза',demo:'land',capKB:2,t:t-5e8},
+    {text:'https://example.com/s',name:'Ссылка',demo:'city',capKB:4,t:t-4e8},
+    {text:'пароль 7hK-2mQ',name:'Пароль',demo:'face',capKB:16,t:t-3e8},
+    {text:'заметка о лете и море',name:'Заметка',demo:'land',capKB:8,t:t-2e8},
+    {text:'∞',name:'Один символ',demo:'city',capKB:1,t:t-1e8}
   ];};
   let items=Store.read(GAL_KEY,null);
   if(!Array.isArray(items)||!items.length)items=seed();
   items=items.filter(x=>x&&typeof x.text==='string');
   let picked={},view=Store.read(VIEW_KEY,'all');
-  const cache=new Map(),CACHE_MAX=40;
-  const FILTERS=[{id:'all',label:'Все'},{id:'short',label:'Короткие'},{id:'long',label:'Длинные'},{id:'rich',label:'Богатая палитра'},{id:'lean',label:'Много места'}];
-  const keyOf=it=>it.text+'|'+it.demo+'|'+it.palIdx;
+  const cache=new Map(),MAX=40;
+  const FILTERS=[{id:'all',label:'Все'},{id:'short',label:'Короткие'},{id:'long',label:'Длинные'},{id:'small',label:'Компактные'},{id:'large',label:'С запасом'}];
+  const keyOf=it=>it.text+'|'+it.demo+'|'+it.capKB;
   const save=()=>Store.write(GAL_KEY,items);
   function thumb(canvas,item){
     const key=keyOf(item);
     let id=cache.get(key);
     if(!id){
       const src=Photo.demo(item.demo||'face');
-      const st=Object.assign({},Settings,{workRes:256,crop:1,offsetX:50,offsetY:50,brightness:100,contrast:100,saturation:100,warm:0});
+      const st=Object.assign({},Settings,{workRes:256,crop:1,offsetX:50,offsetY:50,brightness:100,contrast:100,saturation:100,warm:0,sharp:0});
       const fr=Photo.frame(src,st);
-      const q=Quantize.medianCut(fr,PALETTES[clamp(item.palIdx,0,7)]);
-      const r=Quantize.apply(fr,q.pal,q.map,false);
       const tmp=document.createElement('canvas');tmp.width=tmp.height=SIDE;
       const tx=tmp.getContext('2d');
-      id=tx.createImageData(SIDE,SIDE);id.data.set(r.out);
-      if(cache.size>=CACHE_MAX){const first=cache.keys().next().value;cache.delete(first);}
+      id=tx.createImageData(SIDE,SIDE);id.data.set(fr);
+      if(cache.size>=MAX)cache.delete(cache.keys().next().value);
       cache.set(key,id);
     }else{cache.delete(key);cache.set(key,id);}
     canvas.width=canvas.height=SIDE;
@@ -1397,8 +1342,8 @@ const Gallery=(()=>{
     const len=enc(it.text).length;
     if(view==='short')return len<=16;
     if(view==='long')return len>16;
-    if(view==='rich')return it.palIdx>=4;
-    if(view==='lean')return it.palIdx<=2;
+    if(view==='small')return it.capKB<=4;
+    if(view==='large')return it.capKB>=16;
     return true;
   }
   function visible(){
@@ -1447,7 +1392,7 @@ const Gallery=(()=>{
       const ky=document.createElement('div');ky.className='gcard-key';ky.textContent=item.text.length>24?item.text.slice(0,24)+'…':item.text;
       const ft=document.createElement('div');ft.className='gcard-foot';
       const f1=document.createElement('span');f1.textContent=nf(enc(item.text).length)+' Б';
-      const f2=document.createElement('span');f2.textContent=PALETTES[item.palIdx]+' цв';
+      const f2=document.createElement('span');f2.textContent=item.capKB+' КБ';
       ft.append(f1,f2);meta.append(nm,ky,ft);
       const ac=document.createElement('div');ac.className='gcard-actions';
       const open=document.createElement('button');open.className='btn btn-acid';open.textContent='Открыть';
@@ -1475,9 +1420,9 @@ const Gallery=(()=>{
   }
   return {
     render,buildFilters,thumb,remove,visible,
-    add(text,palIdx){
-      if(items.some(x=>x.text===text&&x.palIdx===palIdx))return false;
-      items.push({text,name:text.length>20?text.slice(0,20)+'…':text,demo:'face',palIdx,t:Date.now()});
+    add(text,capKB){
+      if(items.some(x=>x.text===text&&x.capKB===capKB))return false;
+      items.push({text,name:text.length>20?text.slice(0,20)+'…':text,demo:'face',capKB,t:Date.now()});
       if(items.length>60)items.shift();
       save();render();return true;
     },
@@ -1508,16 +1453,13 @@ const App=(()=>{
   })();
 
   function syncControls(){
-    const map={cropRange:'crop',offsetXRange:'offsetX',offsetYRange:'offsetY',brightRange:'brightness',
-      contrastRange:'contrast',satRange:'saturation',warmRange:'warm',glowRange:'glow',grainRange:'grain',scaleRange:'scale'};
+    const map={capRange:'capKB',cropRange:'crop',offsetXRange:'offsetX',offsetYRange:'offsetY',
+      brightRange:'brightness',contrastRange:'contrast',satRange:'saturation',warmRange:'warm',
+      sharpRange:'sharp',glowRange:'glow',grainRange:'grain',scaleRange:'scale'};
     Object.keys(map).forEach(id=>{const e=Dom.get(id);if(e){e.value=Settings[map[id]];Dom.fill(e);}});
-    const pr=Dom.get('paletteRange');if(pr){pr.value=Settings.palIdx;Dom.fill(pr);}
     Dom.value('workRes',Settings.workRes);Dom.value('shapeSelect',Settings.shape);
-    const d=Dom.get('ditherToggle');if(d)d.checked=Settings.dither;
-    const p=Dom.get('packToggle');if(p)p.checked=Settings.pack;
     const l=Dom.get('liveToggle');if(l)l.checked=Settings.live;
-    const cnt=paletteCount();
-    Dom.text('paletteValue',cnt+' · '+PngEnc.depthFor(cnt)+' бит');
+    Dom.text('capValue',Settings.capKB+' КБ');
     Dom.text('cropValue',Settings.crop.toFixed(2));
     Dom.text('offsetXValue',Settings.offsetX+' %');
     Dom.text('offsetYValue',Settings.offsetY+' %');
@@ -1525,75 +1467,60 @@ const App=(()=>{
     Dom.text('contrastValue',Settings.contrast+' %');
     Dom.text('satValue',Settings.saturation+' %');
     Dom.text('warmValue',String(Settings.warm));
+    Dom.text('sharpValue',String(Settings.sharp));
     Dom.text('glowValue',String(Settings.glow));
     Dom.text('grainValue',String(Settings.grain));
     Dom.text('scaleValue','×'+Settings.scale);
-    Dom.text('codecReadout',Zlib.mode);
-  }
-
-  function paintPalette(){
-    const host=Dom.get('paletteStrip');if(!host)return;
-    host.innerHTML='';
-    const cols=State.palColors.length?State.palColors:[[40,44,70]];
-    for(let i=0;i<16;i++){
-      const c=cols[Math.min(cols.length-1,Math.floor(i/16*cols.length))]||cols[0];
-      const el=document.createElement('i');
-      el.style.background=`rgb(${c[0]},${c[1]},${c[2]})`;
-      host.append(el);
-    }
+    Dom.text('readCap',nf(Settings.capKB*1024)+' Б');
   }
 
   function refreshInput(){
-    const text=Dom.read('messageInput',''),bytes=enc(text).length,cap=State.capacity;
-    const over=cap>0&&bytes>cap,pct=cap?Math.min(bytes,cap)/cap*100:0;
+    const text=Dom.read('messageInput',''),bytes=enc(text).length;
+    const cap=Settings.capKB*1024;
+    const over=bytes>cap,pct=Math.min(bytes,cap)/cap*100;
     Dom.text('msgBytes',nf(bytes));
-    Dom.text('msgCap',cap?nf(cap):'—');
-    Dom.text('msgUse',cap?pct.toFixed(1)+' %':'0 %');
+    Dom.text('msgCap',nf(cap));
+    Dom.text('msgUse',pct.toFixed(1)+' %');
     Dom.width('msgBar',Math.min(100,pct)+'%');
     Dom.cls('msgBar','is-over',over);Dom.cls('msgBytes','is-over',over);
-    const ready=State.hasSource&&text.trim().length>0&&cap>0&&!over;
+    const ready=State.hasSource&&text.trim().length>0&&!over;
     Dom.disabled('buildBtn',!ready);Dom.disabled('deckBuildBtn',!ready);
     Dom.text('buildTag',ready?nf(cap)+' Б места':(State.hasSource?(over?'строка длинная':'нужна строка'):'нужно фото'));
     const v=Dom.get('buildVerdict');
     if(v){
       if(!State.hasSource){v.className='verdict is-idle';v.innerHTML='<i class="verdict-dot"></i><span>Загрузи фото — шаг 1</span>';}
       else if(!text.trim()){v.className='verdict is-idle';v.innerHTML='<i class="verdict-dot"></i><span>Фото есть. Введи строку</span>';}
-      else if(!cap){v.className='verdict is-idle';v.innerHTML='<i class="verdict-dot"></i><span>Идёт замер места…</span>';}
       else if(over){
-        const need=bytes-cap;
-        let suggest=null;
-        for(let i=Settings.palIdx-1;i>=0;i--){
-          const lv=State.levels.find(l=>l.palIdx===i);
-          if(lv&&lv.capacity>=bytes){suggest=i;break;}
-        }
+        const needKB=Math.ceil(bytes/1024);
         v.className='verdict is-bad';
-        v.innerHTML='<i class="verdict-dot"></i><span>Не влезает: уберите '+nf(need)+' Б'+(suggest!==null?' или снизьте палитру до '+PALETTES[suggest]+' цветов':'')+'</span>'
-          +(suggest!==null?'<code id="fixPal" style="cursor:pointer;color:var(--acid)">применить '+PALETTES[suggest]+'</code>':'<code>+'+nf(need)+' Б</code>');
-        const fix=Dom.get('fixPal');
-        if(fix)fix.onclick=()=>{Settings.palIdx=suggest;syncControls();saveSettings();request('build');};
+        v.innerHTML='<i class="verdict-dot"></i><span>Не влезает: уберите '+nf(bytes-cap)+' Б или поднимите ёмкость</span>'
+          +(needKB<=64?'<code id="fixCap" style="cursor:pointer;color:var(--acid)">взять '+needKB+' КБ</code>':'<code>+'+nf(bytes-cap)+' Б</code>');
+        const fix=Dom.get('fixCap');
+        if(fix)fix.onclick=()=>{Settings.capKB=clamp(needKB,1,64);syncControls();saveSettings();request('build');};
       }
-      else{v.className='verdict is-ok';v.innerHTML='<i class="verdict-dot"></i><span>Готово: '+nf(bytes)+' Б из '+nf(cap)+' Б · файл будет ровно 41 616 Б</span><code>'+pct.toFixed(1)+' %</code>';}
+      else{v.className='verdict is-ok';v.innerHTML='<i class="verdict-dot"></i><span>Готово: '+nf(bytes)+' Б строки в чанке '+nf(cap)+' Б · пиксели не меняются</span><code>'+pct.toFixed(1)+' %</code>';}
     }
-    Dom.text('readPhoto',State.baseSize?nf(State.baseSize)+' Б':'—');
-    Dom.text('readCap',cap?nf(cap)+' Б':'—');
-    const g=State.gradeInfo;
-    Dom.text('gradeLabel',State.hasSource?g.label:'—');
-    const gb=Dom.get('gradeBar');
-    if(gb){gb.style.width=(State.hasSource?g.score*100:0)+'%';gb.style.background=g.color;}
+    Dom.text('readPhoto',State.baseSize?kb(State.baseSize):'—');
+    Dom.text('readChunk',State.chunkLen?kb(State.chunkLen+CHUNK_OH):kb(Settings.capKB*1024+HEADER+CHUNK_OH));
+    Dom.text('readFile',State.file?kb(State.file.length):'—');
+    Dom.text('bppReadout',State.baseSize?(State.baseSize/PIXELS).toFixed(2):'—');
   }
 
   function paintAvatar(){
     const canvas=Dom.get('avatarCanvas');if(!canvas)return;
     if(State.view==='bytes'&&State.file){
-      Analysis.byteMap(canvas,State.file);
+      const dims=Analysis.byteMap(canvas,State.file);
+      State.byteMapDims=dims;
       canvas.style.borderRadius='0';
-      Dom.text('hudDims','204 × 204');Dom.text('hudBytes','41 616 ячеек');Dom.text('hudPal','по байту на ячейку');
-    }else if(State.quantized){
+      Dom.text('hudDims',dims.cols+' × '+dims.rows);
+      Dom.text('hudBytes',nf(State.file.length)+' ячеек');
+      Dom.text('hudDepth','по байту на ячейку');
+    }else if(State.pixels){
       canvas.width=canvas.height=SIDE;
       const x=canvas.getContext('2d'),id=x.createImageData(SIDE,SIDE);
-      id.data.set(State.quantized);x.putImageData(id,0,0);
+      id.data.set(State.pixels);x.putImageData(id,0,0);
       if(Settings.glow>0){
-        x.save();x.globalCompositeOperation='lighter';x.globalAlpha=(Settings.glow/100)*.22;
+        x.save();x.globalCompositeOperation='lighter';x.globalAlpha=(Settings.glow/100)*.2;
         try{x.filter='blur(2px)';}catch(e){}
         x.drawImage(canvas,0,0);x.restore();
         try{x.filter='none';}catch(e){}
@@ -1604,14 +1531,14 @@ const App=(()=>{
       }
       canvas.style.borderRadius=Settings.shape==='round'?'50%':'0';
       Dom.text('hudDims','102 × 102');
-      Dom.text('hudBytes',State.file?nf(State.file.length)+' Б':kb(State.baseSize));
-      Dom.text('hudPal',State.actualColors+' цв · '+State.depth+' бит');
+      Dom.text('hudBytes',State.file?kb(State.file.length):(State.baseSize?kb(State.baseSize):'—'));
+      Dom.text('hudDepth','24 бит/px · без палитры');
     }
     const brand=Dom.get('brandCanvas');
-    if(brand&&State.quantized){
+    if(brand&&State.pixels){
       brand.width=brand.height=SIDE;
       const bx=brand.getContext('2d'),id=bx.createImageData(SIDE,SIDE);
-      id.data.set(State.quantized);bx.putImageData(id,0,0);
+      id.data.set(State.pixels);bx.putImageData(id,0,0);
     }
     const src=Dom.get('sourceThumb');
     if(src&&State.frame){
@@ -1621,155 +1548,216 @@ const App=(()=>{
       src.style.borderRadius=Settings.shape==='round'?'50%':'0';
     }
     const res=Dom.get('resultThumb');
-    if(res&&State.quantized){
+    if(res&&State.pixels){
       res.width=res.height=SIDE;
       const rx=res.getContext('2d'),id=rx.createImageData(SIDE,SIDE);
-      id.data.set(State.quantized);rx.putImageData(id,0,0);
+      id.data.set(State.pixels);rx.putImageData(id,0,0);
       res.style.borderRadius=Settings.shape==='round'?'50%':'0';
     }
     Dom.text('sourceThumbName',State.sourceName||'—');
-    Dom.text('resultThumbName',State.hasSource?(State.actualColors+' цв · '+kb(State.baseSize)):'—');
+    Dom.text('resultThumbName',State.baseSize?kb(State.baseSize)+' · '+(State.baseSize/PIXELS).toFixed(2)+' Б/px':'—');
     Dom.cls('viewAvatarBtn','is-on',State.view==='avatar');
     Dom.cls('viewBytesBtn','is-on',State.view==='bytes');
   }
 
   function paintLayout(){
     if(!State.file)return;
-    const struct=State.file.length-State.idatLen-State.plteLen-State.chunkLen;
-    const photo=State.idatLen+State.plteLen;
-    const msg=State.msgLen;
-    const fill=State.chunkLen-HEADER-msg+HEADER;
+    const total=State.file.length;
     const seg=(id,val,label)=>{
       const e=Dom.get(id);if(!e)return;
-      e.style.width=(val/FILE_SIZE*100).toFixed(3)+'%';
+      e.style.width=(val/total*100).toFixed(3)+'%';
       const s=e.querySelector('span');
-      if(s)s.textContent=val/FILE_SIZE>0.075?label+' '+nf(val):'';
+      if(s)s.textContent=val/total>0.08?label+' '+nf(val):'';
     };
-    seg('segSig',struct,'PNG');
-    seg('segPhoto',photo,'фото');
-    seg('segMsg',msg,'строка');
-    seg('segFill',fill,'keystream');
-    Dom.text('layoutTotal',nf(FILE_SIZE)+' Б · заполнено 100 %');
+    seg('segPhoto',State.baseSize,'фото');
+    seg('segMsg',State.msgLen,'строка');
+    seg('segFill',total-State.baseSize-State.msgLen,'служебное');
+    Dom.text('layoutTotal',nf(total)+' Б · чанк заполнен на 100 %');
   }
 
   function refreshResult(){
-    Dom.text('resFile',State.file?nf(State.file.length):'—');
     Dom.text('resPhoto',State.baseSize?nf(State.baseSize):'—');
-    Dom.text('resPal',State.actualColors+' цв · '+State.depth+' бит/px');
-    Dom.text('resMsg',nf(State.msgLen));
-    Dom.text('resShare',State.file?(State.msgLen/FILE_SIZE*100).toFixed(1)+' % файла':'доля файла');
+    Dom.text('resPerPx',State.baseSize?(State.baseSize/PIXELS).toFixed(2)+' Б/px · 24 бит цвет':'байт на пиксель');
+    Dom.text('resChunk',State.chunkLen?nf(State.chunkLen+CHUNK_OH):'—');
+    Dom.text('resMsg',State.msgLen?'строка '+nf(State.msgLen)+' Б':'строка');
+    Dom.text('resFile',State.file?nf(State.file.length):'—');
+    Dom.text('resShare',State.file&&State.msgLen?(State.msgLen/State.file.length*100).toFixed(1)+' % файла':'доля сообщения');
     Dom.text('resEntropy',State.entropyBits?State.entropyBits.toFixed(3):'—');
-    Dom.text('histLabel',State.entropyBits?State.entropyBits.toFixed(3)+' бит/байт · '+nf(State.chunkLen-HEADER)+' Б':'—');
+    Dom.text('histLabel',State.entropyBits?State.entropyBits.toFixed(3)+' бит/байт · '+nf(State.bodyLen)+' Б':'—');
     Dom.text('timeReadout',State.elapsed?State.elapsed.toFixed(0)+' мс':'— мс');
-    Dom.text('codecReadout',Zlib.mode);
     Dom.text('stateReadout',running?'обработка':(State.built?'готово':'ожидание'));
     const v=Dom.get('resultVerdict');
     if(v&&State.built){
-      const exact=State.file.length===FILE_SIZE;
-      v.className='verdict '+(exact?'is-ok':'is-bad');
-      v.innerHTML='<i class="verdict-dot"></i><span>'+(exact
-        ? 'Файл ровно '+nf(FILE_SIZE)+' Б · '+State.actualColors+' цветов, '+State.depth+' бит/px · вид «'+State.gradeInfo.label+'» (сред '+State.dev.mean.toFixed(2)+', p99 '+State.dev.p99.toFixed(1)+')'
-        : 'Размер '+nf(State.file.length)+' Б не совпал с каноном')+'</span><code>'+State.fingerprint+'</code>';
+      v.className='verdict is-ok';
+      v.innerHTML='<i class="verdict-dot"></i><span>Пиксели — обычный PNG фото, '+nf(State.baseSize)+' Б, '+(State.baseSize/PIXELS).toFixed(2)+' Б/px. Сообщение '+nf(State.msgLen)+' Б в чанке. LSB не тронут.</span><code>'+State.fingerprint+'</code>';
     }
     Dom.text('footerStatus',State.built
-      ? '102×102 · '+nf(FILE_SIZE)+' Б · фото '+nf(State.baseSize)+' Б · строка '+nf(State.msgLen)+' Б · '+State.actualColors+' цв'
+      ? '102×102 · фото '+kb(State.baseSize)+' · строка '+nf(State.msgLen)+' Б · файл '+kb(State.file.length)
       : 'загрузи фото → введи строку → собери файл');
     paintLayout();
     const hc=Dom.get('histCanvas');
     if(hc&&State.built)Analysis.histogram(hc,State.hist);
+    renderChunkTable();
   }
 
-  function renderLevels(){
-    const host=Dom.get('capacityTable');if(!host)return;
+  function renderChunkTable(){
+    const host=Dom.get('chunkTable');if(!host)return;
     host.innerHTML='';
-    if(!State.levels.length){
+    if(!State.file){
       const tr=document.createElement('tr');
-      tr.innerHTML='<td colspan="6" style="text-align:left;color:var(--mute2)">Замер появится после загрузки фото</td>';
-      host.append(tr);return;
+      tr.innerHTML='<td colspan="4" style="text-align:left;color:var(--mute2)">Собери файл — появится список чанков</td>';
+      host.append(tr);
+      const sv=Dom.get('structureVerdict');
+      if(sv){sv.className='verdict is-idle';sv.innerHTML='<i class="verdict-dot"></i><span>Собери файл, чтобы увидеть структуру</span>';}
+      return;
     }
-    State.levels.slice().reverse().forEach(l=>{
+    const chunks=Png.parse(State.file)||[];
+    const total=State.file.length;
+    const known=new Set(['IHDR','PLTE','IDAT','IEND','tRNS','gAMA','cHRM','sRGB','iCCP','tEXt','zTXt','iTXt','bKGD','pHYs','sBIT','hIST','tIME']);
+    let unknown=0;
+    chunks.forEach(c=>{
+      const isPrivate=c.type===CHUNK;
+      if(!known.has(c.type))unknown++;
       const tr=document.createElement('tr');
-      if(l.palIdx===Settings.palIdx)tr.className='is-current';
-      const cls=l.share>=85?'hi':l.share>=70?'mid':'lo';
-      tr.innerHTML='<td>'+l.colors+' цв</td><td>'+l.depth+'</td><td>'+nf(l.photo)+'</td>'
-        +'<td class="'+cls+'">'+nf(l.capacity)+'</td><td>'+l.share.toFixed(1)+' %</td><td>'+l.grade+'</td>';
-      tr.onclick=()=>{Settings.palIdx=l.palIdx;syncControls();saveSettings();request('build');};
+      if(isPrivate)tr.className='is-flag';
+      const size=c.len+CHUNK_OH;
+      const status=isPrivate?'<span class="lo">сообщение · виден</span>':(known.has(c.type)?'<span class="hi">стандартный</span>':'<span class="mid">неизвестный</span>');
+      tr.innerHTML='<td>'+c.type+'</td><td>'+nf(size)+'</td><td>'+(size/total*100).toFixed(1)+' %</td><td>'+status+'</td>';
       host.append(tr);
     });
+    const sv=Dom.get('structureVerdict');
+    if(sv){
+      sv.className='verdict is-idle';
+      sv.innerHTML='<i class="verdict-dot"></i><span>Статистика пикселей чистая, но чанк avMs виден обходчику чанков. Это разделение слоёв, а не скрытность.</span><code>'+chunks.length+' чанков</code>';
+    }
   }
 
-  async function measureLevels(gen){
-    if(!State.frame||State.levelsBusy)return;
-    State.levelsBusy=true;
-    const sig=State.frameSig;
-    const out=[];
-    for(let i=0;i<PALETTES.length;i++){
-      if(gen!==reqGen)break;
-      const q=Quantize.medianCut(State.frame,PALETTES[i]);
-      const r=Quantize.apply(State.frame,q.pal,q.map,Settings.dither);
-      const encRes=await PngEnc.encode(r.indices,q.pal,SIDE,SIDE,Settings.pack);
-      if(gen!==reqGen){State.levelsBusy=false;return;}
-      const cap=Math.max(0,FILE_SIZE-encRes.file.length-CHUNK_OH-HEADER);
-      const dev=Analysis.deviation(State.frame,r.out);
-      out.push({palIdx:i,colors:q.pal.length,depth:encRes.depth,photo:encRes.file.length,
-        capacity:cap,share:cap/FILE_SIZE*100,grade:Analysis.grade(dev).label});
+  function renderDetectors(){
+    const host=Dom.get('detectorList');if(!host)return;
+    host.innerHTML='';
+    if(!State.forensic){
+      const el=document.createElement('div');
+      el.className='det is-idle';
+      el.innerHTML='<div class="det-icon">◈</div><div class="det-body"><div class="det-name">Детекторы не запускались</div>'
+        +'<div class="det-detail">Собери файл и нажми «Прогнать детекторы» — они считаются на реальных пикселях 102².</div></div>'
+        +'<div class="det-state">ОЖИДАНИЕ</div>';
+      host.append(el);
+      return;
     }
-    State.levelsBusy=false;
-    if(gen!==reqGen)return;
-    State.levels=out;State.levelsSig=sig;
-    renderLevels();refreshInput();
+    const F=State.forensic;
+    const avgRatio=F.reduce((a,d)=>a+d.chi.ratio,0)/3;
+    const maxP=Math.max(...F.map(d=>d.chi.p));
+    const minZ=Math.min(...F.map(d=>Math.abs(d.runs.z)));
+    const minAsym=Math.min(...F.map(d=>d.rs.asym));
+    const minCorr=Math.min(...F.map(d=>Math.abs(d.res.corr)));
+
+    const rows=[
+      {
+        icon:'χ²',
+        name:'χ² Вестфельда · POV',
+        detail:F.map(d=>d.name+': χ²/df='+d.chi.ratio.toFixed(1)+' (df '+d.chi.df+', p='+d.chi.p.toFixed(4)+')').join(' · '),
+        note:'Пары значений 2i / 2i+1. При LSB-встраивании частоты выравниваются, χ²/df → 1 и p → 1. Здесь пары не выровнены.',
+        state:maxP>0.95?'signal':(maxP>0.8?'warn':'clean'),
+        label:maxP>0.95?'СИГНАЛ':(maxP>0.8?'ГРАНЬ':'НОРМА'),
+        extra:'средний χ²/df = '+avgRatio.toFixed(1)
+      },
+      {
+        icon:'⇄',
+        name:'Тест серий · bit0',
+        detail:F.map(d=>d.name+': z='+d.runs.z.toFixed(2)+', серий '+nf(d.runs.runs)+' (ожид. '+d.runs.expected.toFixed(0)+')').join(' · '),
+        note:'Случайная нагрузка даёт i.i.d. плоскость и z ≈ 0. Естественное фото коррелировано, |z| велико.',
+        state:minZ<2?'signal':(minZ<3?'warn':'clean'),
+        label:minZ<2?'СИГНАЛ':(minZ<3?'ГРАНЬ':'НОРМА'),
+        extra:'минимальный |z| = '+minZ.toFixed(2)
+      },
+      {
+        icon:'◆',
+        name:'RS · асимметрия R−S',
+        detail:F.map(d=>d.name+': '+(d.rs.asym*100).toFixed(1)+' % (R '+nf(d.rs.R)+' / S '+nf(d.rs.S)+')').join(' · '),
+        note:'Переворот LSB по маске [0,1,1,0]. У чистого фото шероховатость растёт: R > S. При встраивании R ≈ S.',
+        state:minAsym<0.03?'signal':(minAsym<0.08?'warn':'clean'),
+        label:minAsym<0.03?'СИГНАЛ':(minAsym<0.08?'ГРАНЬ':'НОРМА'),
+        extra:'минимальная асимметрия = '+(minAsym*100).toFixed(1)+' %'
+      },
+      {
+        icon:'▲',
+        name:'LSB ↔ остаток предсказателя',
+        detail:F.map(d=>d.name+': r='+d.res.corr.toFixed(4)).join(' · '),
+        note:'Корреляция младшего бита с остатком от среднего четырёх соседей. У фото связь есть, у случайной нагрузки исчезает.',
+        state:minCorr<0.01?'signal':(minCorr<0.03?'warn':'clean'),
+        label:minCorr<0.01?'СИГНАЛ':(minCorr<0.03?'ГРАНЬ':'НОРМА'),
+        extra:'минимальная |r| = '+minCorr.toFixed(4)
+      }
+    ];
+    rows.forEach(r=>{
+      const el=document.createElement('div');
+      el.className='det is-'+r.state;
+      el.innerHTML='<div class="det-icon">'+r.icon+'</div>'
+        +'<div class="det-body"><div class="det-name">'+r.name+'</div>'
+        +'<div class="det-detail">'+r.detail+'</div>'
+        +'<div class="det-note">'+r.note+' <b style="color:var(--paper)">'+r.extra+'</b></div></div>'
+        +'<div class="det-state">'+r.label+'</div>';
+      host.append(el);
+    });
+    const signals=rows.filter(r=>r.state==='signal').length;
+    const warns=rows.filter(r=>r.state==='warn').length;
+    const v=Dom.get('forensicVerdict');
+    if(v){
+      v.className='verdict '+(signals?'is-bad':(warns?'is-idle':'is-ok'));
+      v.innerHTML='<i class="verdict-dot"></i><span>'
+        +(signals?'Сигналов: '+signals+' — пиксели выглядят нагруженными'
+          :(warns?'Граней: '+warns+' — пограничные значения, но LSB не выровнен'
+            :'Все четыре детектора читают пиксели как естественное фото. LSB-нагрузки нет.'))
+        +'</span><code>'+rows.length+' детектора · 3 канала</code>';
+    }
   }
 
   async function pipeline(kind,gen){
     if(!State.hasSource)return;
     State.frame=Photo.frame(State.source,Settings);
-    State.frameSig=fpBytes(State.frame)^(Settings.dither?0x9e37:0);
-    const q=Quantize.medianCut(State.frame,paletteCount());
-    const r=Quantize.apply(State.frame,q.pal,q.map,Settings.dither);
-    State.palColors=q.pal;State.actualColors=q.pal.length;
-    State.quantized=r.out;State.indices=r.indices;
-    State.dev=Analysis.deviation(State.frame,r.out);
-    State.gradeInfo=Analysis.grade(State.dev);
-    const encRes=await PngEnc.encode(r.indices,q.pal,SIDE,SIDE,Settings.pack);
+    State.pixels=State.frame;
+    const canvas=Photo.canvasOf(State.frame);
+    const blob=await Photo.blobOf(canvas);
     if(gen!==reqGen)return;
-    State.base=encRes.file;State.baseSize=encRes.file.length;
-    State.depth=encRes.depth;State.idatLen=encRes.idatLen;State.plteLen=encRes.plteLen;
-    State.capacity=Math.max(0,FILE_SIZE-encRes.file.length-CHUNK_OH-HEADER);
-    paintPalette();paintAvatar();refreshInput();refreshResult();
-    Dom.width('buildProgress','40%');
+    if(!blob)throw new Error('PNG не закодирован');
+    State.cleanBlob=blob;
+    State.base=new Uint8Array(await blob.arrayBuffer());
+    if(gen!==reqGen)return;
+    State.baseSize=State.base.length;
+    paintAvatar();refreshInput();refreshResult();
+    Dom.width('buildProgress','45%');
     if(kind==='build'){
       const message=Dom.read('messageInput','');
-      const bytes=enc(message).length;
       if(!message.trim()){Dom.width('buildProgress','0%');return;}
-      if(bytes>State.capacity){
-        Dom.width('buildProgress','0%');
-        refreshInput();
-        Toast.show('Строка не влезает: '+nf(bytes)+' Б при месте '+nf(State.capacity)+' Б','bad');
+      const bodyLen=Settings.capKB*1024;
+      const bytes=enc(message).length;
+      if(bytes>bodyLen){
+        Dom.width('buildProgress','0%');refreshInput();
+        Toast.show('Строка не влезает: '+nf(bytes)+' Б при ёмкости '+nf(bodyLen)+' Б','bad');
         Sound.failure();return;
       }
-      const chunkLen=FILE_SIZE-State.baseSize-CHUNK_OH;
-      const built=Container.build(message,State.base,chunkLen);
+      const built=Container.build(message,State.base,bodyLen);
       if(built.error){Dom.width('buildProgress','0%');Toast.show('Сборка не удалась','bad');Sound.failure();return;}
-      Dom.width('buildProgress','75%');
-      const file=PngRead.inject(State.base,built.data);
-      if(!file||file.length!==FILE_SIZE)throw new Error('размер файла '+(file?file.length:0));
+      Dom.width('buildProgress','80%');
+      const file=Png.inject(State.base,built.data);
+      if(!file)throw new Error('структура PNG не разобрана');
       State.file=file;State.fileBlob=new Blob([file],{type:'image/png'});
-      State.chunkLen=chunkLen;State.msgLen=built.msgLen;
+      State.chunkLen=built.data.length;State.bodyLen=bodyLen;State.msgLen=built.msgLen;
+      State.capacity=bodyLen;
       const en=Analysis.entropy(built.data.subarray(HEADER));
       State.entropyBits=en.bits;State.hist=en.hist;
       State.elapsed=performance.now()-State.t0;
-      State.fingerprint=fp(State.sourceName+'|'+message+'|'+State.actualColors+'|'+Settings.workRes+'|'+(Settings.dither?1:0));
+      State.fingerprint=fp(State.sourceName+'|'+message+'|'+Settings.workRes+'|'+bodyLen);
       State.built=true;
       Dom.cls('viewport','has-image',true);
       const em=Dom.get('resultEmpty'),bo=Dom.get('resultBody');
       if(em)em.style.display='none';if(bo)bo.style.display='';
-      ['downloadBtn','verifyBtn','saveGalleryBtn','copyTextBtn','downloadBigBtn','deckDownloadBtn'].forEach(id=>Dom.disabled(id,false));
+      ['downloadBtn','verifyBtn','saveGalleryBtn','downloadCleanBtn','downloadBigBtn','deckDownloadBtn'].forEach(id=>Dom.disabled(id,false));
       Dom.width('buildProgress','100%');
       paintAvatar();refreshResult();Gallery.markCurrent();
       Sound.build();
-      Toast.show('Файл собран: ровно '+nf(FILE_SIZE)+' Б, строка '+nf(built.msgLen)+' Б внутри','ok');
+      Toast.show('Собрано: фото '+kb(State.baseSize)+' + строка '+nf(built.msgLen)+' Б в чанке','ok');
     }
-    if(State.levelsSig!==State.frameSig)await measureLevels(gen);
   }
 
   function request(kind){
@@ -1791,21 +1779,17 @@ const App=(()=>{
       refreshInput();refreshResult();
     })();
   }
-
-  function schedule(kind,delay){
-    clearTimeout(pipeTimer);
-    pipeTimer=setTimeout(()=>request(kind),delay??130);
-  }
+  function schedule(kind,delay){clearTimeout(pipeTimer);pipeTimer=setTimeout(()=>request(kind),delay??130);}
 
   async function setSource(src){
     State.source=src.canvas;State.sourceName=src.name;State.sourceDims=src.dims;State.hasSource=true;
-    State.built=false;State.file=null;State.fileBlob=null;State.levels=[];State.levelsSig=0;
-    State.msgLen=0;State.chunkLen=0;State.entropyBits=0;
+    State.built=false;State.file=null;State.fileBlob=null;State.forensic=null;
+    State.msgLen=0;State.chunkLen=0;State.bodyLen=0;State.entropyBits=0;
     Dom.cls('viewport','has-image',false);
     const em=Dom.get('resultEmpty'),bo=Dom.get('resultBody');
     if(em)em.style.display='';if(bo)bo.style.display='none';
-    ['downloadBtn','verifyBtn','saveGalleryBtn','copyTextBtn','downloadBigBtn','deckDownloadBtn'].forEach(id=>Dom.disabled(id,true));
-    renderLevels();
+    ['downloadBtn','verifyBtn','saveGalleryBtn','downloadCleanBtn','downloadBigBtn','deckDownloadBtn'].forEach(id=>Dom.disabled(id,true));
+    renderDetectors();renderChunkTable();
     request((Dom.read('messageInput','')||'').trim()&&Settings.live?'build':'measure');
     Sound.shutter();Toast.show('Фото загружено: '+src.name,'ok');
   }
@@ -1820,7 +1804,6 @@ const App=(()=>{
     if(v){v.className='verdict is-idle';v.innerHTML='<i class="verdict-dot"></i><span>Файл принят. Нажми «Достать строку»</span><code>'+nf(bytes.length)+' Б</code>';}
     Sound.mode();
   }
-
   function showExtractResult(parsed){
     State.extractResult=parsed;
     const out=Dom.get('extractedText');if(out)out.value=parsed.text;
@@ -1831,9 +1814,8 @@ const App=(()=>{
     Dom.text('exCrc',parsed.crc.toString(16).toUpperCase().padStart(8,'0'));
     ['copyExtractBtn','saveExtractBtn','reuseExtractBtn'].forEach(id=>Dom.disabled(id,false));
     const v=Dom.get('extractVerdict');
-    if(v){v.className='verdict is-ok';v.innerHTML='<i class="verdict-dot"></i><span>Извлечено '+nf(parsed.msgLen)+' Б'+(same?', совпало с созданной':'')+' · '+parsed.colors+' цв, '+parsed.depth+' бит · хвост keystream '+(parsed.tailOk?'подтверждён':'НЕ совпал')+'</span><code>'+fp(parsed.text)+'</code>';}
+    if(v){v.className='verdict is-ok';v.innerHTML='<i class="verdict-dot"></i><span>Извлечено '+nf(parsed.msgLen)+' Б'+(same?', совпало с созданной':'')+' · хвост keystream '+(parsed.tailOk?'подтверждён':'НЕ совпал')+'</span><code>'+fp(parsed.text)+'</code>';}
   }
-
   function failExtract(msg){
     const out=Dom.get('extractedText');if(out)out.value='';
     ['copyExtractBtn','saveExtractBtn','reuseExtractBtn'].forEach(id=>Dom.disabled(id,true));
@@ -1842,17 +1824,15 @@ const App=(()=>{
     if(v){v.className='verdict is-bad';v.innerHTML='<i class="verdict-dot"></i><span>'+msg+'</span>';}
     Sound.failure();
   }
-
   function runExtract(){
     if(!State.extractFile){Toast.show('Сначала загрузи файл','warn');return;}
-    const found=PngRead.extract(State.extractFile);
+    const found=Png.extract(State.extractFile);
     if(found.error){failExtract(found.error);Toast.show('Извлечение не удалось','bad');return;}
     const parsed=Container.parse(found.data,found.base);
     if(parsed.error){failExtract(parsed.error);Toast.show('Сообщение повреждено','bad');return;}
     showExtractResult(parsed);
     Sound.success();Toast.show('Строка извлечена','ok');
   }
-
   async function loadExtractFile(file){
     if(!file)return;
     if(!/\.png$/i.test(file.name||'')&&!/^image\/png/.test(file.type)){
@@ -1861,7 +1841,7 @@ const App=(()=>{
     try{
       const bytes=new Uint8Array(await file.arrayBuffer());
       acceptExtract(bytes,file.name||'avatar.png');
-      const found=PngRead.extract(bytes);
+      const found=Png.extract(bytes);
       if(!found.error){
         const parsed=Container.parse(found.data,found.base);
         if(!parsed.error){showExtractResult(parsed);Sound.success();Toast.show('Прочитано прямо из файла','ok');}
@@ -1876,7 +1856,6 @@ const App=(()=>{
     setTimeout(()=>{a.remove();URL.revokeObjectURL(url);},5000);
     Sound.tick();Toast.show('Сохранено: '+name+' · '+kb(blob.size),'ok');
   }
-
   function copyText(text,okMsg){
     const done=()=>{Sound.tick();Toast.show(okMsg,'ok');};
     const fb=()=>{const a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.opacity='0';
@@ -1910,45 +1889,45 @@ const App=(()=>{
       hex(ChaCha.block(key,1,nonce))==='10f1e7e4d13b5915500fdd1fa32071c4c7d1f4c733c068030422aa9ac3d46c4ed2826446079faa0914c2d705d98b02a2b5129cd1de164eb9cbd083e8a2503c4e',
       hex(ChaCha.block(key,1,nonce)).slice(0,48)+'…');
     T('CRC32 «123456789»',Hash.crc32(enc('123456789'))===0xCBF43926,'0x'+Hash.crc32(enc('123456789')).toString(16).toUpperCase());
-    T('Канон 102² RGBA = 41 616 Б',PIXELS*4===FILE_SIZE,nf(PIXELS)+' px × 4');
-    T('Карта байтов 204² = 41 616',204*204===FILE_SIZE,'по байту на ячейку');
-    T('Индексная глубина соответствует палитре',
-      PngEnc.depthFor(2)===1&&PngEnc.depthFor(4)===2&&PngEnc.depthFor(16)===4&&PngEnc.depthFor(256)===8,'1 / 2 / 4 / 8 бит');
+    T('Финал 102×102',State.frame&&State.frame.length===PIXELS*4,nf(PIXELS)+' px × 4 = '+nf(PIXELS*4)+' Б RGBA');
     if(!State.built){
-      addCheck('Проверки файла требуют сборки',false,'собери файл на вкладке РАБОТА');
+      addCheck('Проверки файла требуют сборки',false,'собери файл на вкладке СТУДИЯ');
       const v=Dom.get('checkVerdict');
       if(v){v.className='verdict is-idle';v.innerHTML='<i class="verdict-dot"></i><span>'+pass+'/'+total+' — собери файл для остальных</span>';}
       Toast.show('Собери файл для полного прогона','warn');return;
     }
-    T('Файл ровно 41 616 Б',State.file.length===FILE_SIZE,nf(State.file.length)+' Б');
     const blobBytes=new Uint8Array(await State.fileBlob.arrayBuffer());
-    T('Сериализованный blob идентичен буферу',hex(blobBytes)===hex(State.file),nf(blobBytes.length)+' Б после Blob');
-    const found=PngRead.extract(blobBytes);
-    T('Чанк найден, CRC32 чанка сходится',!found.error,found.error||nf(found.data.length)+' Б чанк');
+    T('Сериализованный blob идентичен буферу',hex(blobBytes)===hex(State.file),nf(blobBytes.length)+' Б');
+    const found=Png.extract(blobBytes);
+    T('Чанк найден, CRC32 чанка сходится',!found.error,found.error||nf(found.data.length)+' Б');
     if(!found.error){
       const parsed=Container.parse(found.data,found.base);
       T('Круг через файл: строка байт в байт',!parsed.error&&parsed.text===Dom.read('messageInput',''),parsed.error||nf(parsed.msgLen)+' Б');
-      T('Хвост равен keystream побайтово',!parsed.error&&parsed.tailOk,parsed.error||(nf(parsed.bodyLen-parsed.msgLen)+' Б проверено'));
-      T('Пиксели вне чанка не тронуты',hex(found.base)===hex(State.base),'base '+nf(found.base.length)+' Б идентичен');
-      T('PNG индексный: colorType 3',found.depth>0&&found.depth<=8,'bitDepth '+found.depth+', '+found.colors+' цветов PLTE');
+      T('Хвост равен keystream побайтово',!parsed.error&&parsed.tailOk,parsed.error||nf(parsed.bodyLen-parsed.msgLen)+' Б проверено');
+      T('Пиксели вне чанка не тронуты',hex(found.base)===hex(State.base),'base '+nf(found.base.length)+' Б идентичен чистому PNG');
+      const ihdr=found.chunks.find(c=>c.type==='IHDR');
+      T('PNG полноцветный, без палитры',ihdr&&ihdr.data[9]!==3,'colorType '+(ihdr?ihdr.data[9]:'?')+' · bitDepth '+(ihdr?ihdr.data[8]:'?'));
+      T('Байт на пиксель в норме PNG',State.baseSize/PIXELS<3.5,(State.baseSize/PIXELS).toFixed(2)+' Б/px');
     }
-    T('Энтропия области ≥ 7.9 бит/байт',State.entropyBits>=7.9,State.entropyBits.toFixed(4)+' бит/байт');
-    const q2=Quantize.medianCut(State.frame,paletteCount());
-    const r2=Quantize.apply(State.frame,q2.pal,q2.map,Settings.dither);
-    const e2=await PngEnc.encode(r2.indices,q2.pal,SIDE,SIDE,Settings.pack);
-    T('Детерминизм: повторное кодирование идентично',hex(e2.file)===hex(State.base),nf(e2.file.length)+' Б, '+Zlib.mode);
+    T('Энтропия чанка ≥ 7.9 бит/байт',State.entropyBits>=7.9,State.entropyBits.toFixed(4));
+    const clean2=await Photo.blobOf(Photo.canvasOf(State.frame));
+    const b2=new Uint8Array(await clean2.arrayBuffer());
+    T('Детерминизм: повторный PNG идентичен',hex(b2)===hex(State.base),nf(b2.length)+' Б');
     const sizes=[];
     for(const res of [256,512,1024,2048]){
       const st=Object.assign({},Settings,{workRes:res});
       const fr=Photo.frame(State.source,st);
-      const qq=Quantize.medianCut(fr,paletteCount());
-      const rr=Quantize.apply(fr,qq.pal,qq.map,Settings.dither);
-      const ee=await PngEnc.encode(rr.indices,qq.pal,SIDE,SIDE,Settings.pack);
-      sizes.push(res+':'+ee.file.length);
+      sizes.push(res+':'+(fr.length===PIXELS*4?'102²':'сбой'));
     }
-    T('Финал 102² при всех рабочих разрешениях',sizes.length===4,sizes.join(' · ')+' Б фото');
-    T('Качество измерено и показано',State.dev.p99>=0,'сред '+State.dev.mean.toFixed(2)+' · p99 '+State.dev.p99.toFixed(1)+' · макс '+State.dev.max+' → «'+State.gradeInfo.label+'»');
-    T('Таблица ёмкости замерена, не оценена',State.levels.length===PALETTES.length,State.levels.length+' уровней кодировано реально');
+    T('Финал 102² при всех рабочих разрешениях',sizes.every(s=>s.endsWith('102²')),sizes.join(' · '));
+    if(State.forensic){
+      const maxP=Math.max(...State.forensic.map(d=>d.chi.p));
+      T('χ² POV: пары не выровнены',maxP<0.95,'максимальный p = '+maxP.toFixed(4));
+      const minZ=Math.min(...State.forensic.map(d=>Math.abs(d.runs.z)));
+      T('Тест серий: плоскость не i.i.d.',minZ>=2,'минимальный |z| = '+minZ.toFixed(2));
+    }else{
+      addCheck('Стегоанализ не запускался',false,'вкладка ФОРЕНЗИКА → Прогнать детекторы');
+    }
     const v=Dom.get('checkVerdict');
     if(v){
       v.className='verdict '+(pass===total?'is-ok':'is-bad');
@@ -1965,9 +1944,8 @@ const App=(()=>{
     const host=Dom.get('drawerFacts');
     if(host){
       host.innerHTML='';
-      const cnt=PALETTES[clamp(item.palIdx,0,7)];
       [['Строка',item.text],['Байт',nf(enc(item.text).length)],['Символов',nf(Array.from(item.text).length)],
-       ['Палитра',cnt+' цв · '+PngEnc.depthFor(cnt)+' бит'],['Кадр','102 × 102'],['Файл','41 616 Б'],
+       ['Ёмкость чанка',item.capKB+' КБ'],['Кадр','102 × 102 · 24 бит'],['Пиксели','не тронуты'],
        ['Фото','демо-'+(item.demo||'face')],['Отпечаток',fp(item.text)],
        ['Сохранено',new Date(item.t).toLocaleString('ru-RU')]].forEach(([k,v])=>{
         const row=document.createElement('div');row.className='drawer-row';
@@ -1998,30 +1976,31 @@ const App=(()=>{
   }
 
   async function openItem(item){
-    Settings.palIdx=clamp(item.palIdx,0,7);
+    Settings.capKB=clamp(item.capKB,1,64);
     Dom.value('messageInput',item.text);
     syncControls();saveSettings();
-    await setSource({canvas:Photo.demo(item.demo||'face'),name:'демо-'+(item.demo||'face'),dims:'560×560'});
-    closeDrawer();showPanel('Work');
+    await setSource({canvas:Photo.demo(item.demo||'face'),name:'демо-'+(item.demo||'face'),dims:'640×640'});
+    closeDrawer();showPanel('Studio');
     request('build');
   }
 
   function showPanel(name){
-    [['Work','tabWork','panelWork'],['Gallery','tabGallery','panelGallery'],['Verify','tabVerify','panelVerify']]
+    [['Studio','tabStudio','panelStudio'],['Gallery','tabGallery','panelGallery'],['Forensic','tabForensic','panelForensic']]
       .forEach(([k,t,p])=>{
         Dom.cls(p,'is-active',k===name);
         const tab=Dom.get(t);if(tab)tab.setAttribute('aria-selected',String(k===name));
       });
     Sound.mode();
     if(name==='Gallery')Gallery.render();
-    if(name==='Verify')renderLevels();
+    if(name==='Forensic'){renderDetectors();renderChunkTable();}
   }
 
   function bindRange(id,key,kind){
     Dom.on(id,'input',e=>{
-      Settings[key]=+e.target.value;syncControls();
+      Settings[key]=+e.target.value;syncControls();refreshInput();
       if(kind==='pipe')schedule('measure');
-      else if(kind==='paint'){paintAvatar();}
+      else if(kind==='paint')paintAvatar();
+      else if(kind==='cap')schedule(State.built?'build':'measure');
       saveSettings();
     });
   }
@@ -2037,7 +2016,7 @@ const App=(()=>{
   }
 
   function init(){
-    Dom.on('paletteRange','input',e=>{Settings.palIdx=clamp(+e.target.value,0,7);syncControls();saveSettings();schedule('measure');});
+    bindRange('capRange','capKB','cap');
     bindRange('cropRange','crop','pipe');
     bindRange('offsetXRange','offsetX','pipe');
     bindRange('offsetYRange','offsetY','pipe');
@@ -2045,16 +2024,13 @@ const App=(()=>{
     bindRange('contrastRange','contrast','pipe');
     bindRange('satRange','saturation','pipe');
     bindRange('warmRange','warm','pipe');
+    bindRange('sharpRange','sharp','pipe');
     bindRange('glowRange','glow','paint');
     bindRange('grainRange','grain','paint');
     bindRange('scaleRange','scale','none');
 
     Dom.on('workRes','change',e=>{Settings.workRes=+e.target.value;saveSettings();schedule('measure');});
     Dom.on('shapeSelect','change',e=>{Settings.shape=e.target.value;saveSettings();paintAvatar();});
-    Dom.on('ditherToggle','change',e=>{Settings.dither=e.target.checked;saveSettings();schedule('measure');
-      Toast.show(Settings.dither?'Дизеринг включён — вид мягче, фото весит больше':'Дизеринг выключен','ok');});
-    Dom.on('packToggle','change',e=>{Settings.pack=e.target.checked;saveSettings();schedule('measure');
-      Toast.show(Settings.pack?'Уплотнение: выбирается лучший фильтр строк':'Уплотнение выключено — быстрее, фото крупнее','ok');});
     Dom.on('liveToggle','change',e=>{Settings.live=e.target.checked;saveSettings();});
 
     bindDrop('photoDrop','photoInput',file=>{
@@ -2065,7 +2041,7 @@ const App=(()=>{
     document.querySelectorAll('[data-demo]').forEach(btn=>{
       btn.addEventListener('click',()=>{
         const kind=btn.getAttribute('data-demo');
-        setSource({canvas:Photo.demo(kind),name:'демо-'+kind,dims:'560×560'});
+        setSource({canvas:Photo.demo(kind),name:'демо-'+kind,dims:'640×640'});
       });
     });
 
@@ -2093,7 +2069,7 @@ const App=(()=>{
     Dom.on('viewBytesBtn','click',()=>{
       if(!State.file){Toast.show('Сначала собери файл','warn');return;}
       State.view='bytes';paintAvatar();Sound.tick();
-      Toast.show('41 616 ячеек — по одной на байт файла','ok');
+      Toast.show('Карта байтов файла — по ячейке на байт','ok');
     });
 
     Dom.on('takeCurrentBtn','click',()=>{
@@ -2126,23 +2102,22 @@ const App=(()=>{
     };
     Dom.on('downloadBtn','click',savePng);
     Dom.on('deckDownloadBtn','click',savePng);
+    Dom.on('downloadCleanBtn','click',()=>{
+      if(!State.cleanBlob){Toast.show('Сначала загрузи фото','warn');return;}
+      download(State.cleanBlob,'avatar-102-clean.png');
+      Toast.show('Чистый PNG — тот же кадр без чанка','ok');
+    });
     Dom.on('verifyBtn','click',()=>{
       if(!State.file){Toast.show('Сначала собери файл','warn');return;}
       acceptExtract(State.file,'собранный аватар');runExtract();
       const z=Dom.get('extractDrop');if(z)z.scrollIntoView({behavior:'smooth',block:'center'});
     });
-    Dom.on('copyTextBtn','click',()=>{
-      if(!State.file){Toast.show('Сначала собери файл','warn');return;}
-      let bin='';for(let i=0;i<State.file.length;i++)bin+=String.fromCharCode(State.file[i]);
-      const b64=btoa(bin);
-      copyText(b64,'Скопировано '+nf(b64.length)+' знаков Base64');
-    });
     Dom.on('downloadBigBtn','click',async()=>{
-      if(!State.quantized){Toast.show('Сначала собери файл','warn');return;}
+      if(!State.pixels){Toast.show('Сначала загрузи фото','warn');return;}
       const s=SIDE*Settings.scale;
       const c=document.createElement('canvas');c.width=c.height=s;
       const x=c.getContext('2d');x.imageSmoothingEnabled=false;
-      x.drawImage(Photo.canvasOf(State.quantized),0,0,s,s);
+      x.drawImage(Photo.canvasOf(State.pixels),0,0,s,s);
       const blob=await Photo.blobOf(c);
       if(!blob){Toast.show('Не удалось создать копию','bad');return;}
       download(blob,'view-x'+Settings.scale+'.png');
@@ -2151,7 +2126,7 @@ const App=(()=>{
 
     Dom.on('saveGalleryBtn','click',()=>{
       if(!State.built){Toast.show('Сначала собери файл','warn');return;}
-      const ok=Gallery.add(Dom.read('messageInput',''),Settings.palIdx);
+      const ok=Gallery.add(Dom.read('messageInput',''),Settings.capKB);
       Toast.show(ok?'Файл сохранён в коллекцию':'Уже в коллекции',ok?'ok':'warn');
       if(ok)Sound.tick();
     });
@@ -2175,7 +2150,7 @@ const App=(()=>{
       const x=c.getContext('2d');x.imageSmoothingEnabled=false;
       x.fillStyle='#05060d';x.fillRect(0,0,c.width,c.height);
       x.fillStyle='#b6ff3d';x.font='700 13px monospace';
-      x.fillText('АВАТАРЫ 102² · ИНДЕКСНЫЙ PNG · 41 616 Б',pad,22);
+      x.fillText('АВАТАРЫ 102² · ПИКСЕЛИ КАК У ФОТО',pad,22);
       list.forEach((item,i)=>{
         const t=document.createElement('canvas');Gallery.thumb(t,item);
         const cx=pad+(i%cols)*cw,cy=28+pad+Math.floor(i/cols)*chh;
@@ -2185,7 +2160,7 @@ const App=(()=>{
         x.beginPath();x.arc(cx+ts/2,cy+ts/2,ts/2,0,6.283);x.stroke();
         x.fillStyle='#e9edfb';x.font='10px monospace';x.fillText((item.name||'').slice(0,16),cx,cy+ts+14);
         x.fillStyle='#22e0ff';x.font='9px monospace';x.fillText(item.text.slice(0,18),cx,cy+ts+26);
-        x.fillStyle='#636b93';x.fillText(PALETTES[item.palIdx]+' цв · '+nf(enc(item.text).length)+' Б',cx,cy+ts+38);
+        x.fillStyle='#636b93';x.fillText(item.capKB+' КБ · '+nf(enc(item.text).length)+' Б',cx,cy+ts+38);
       });
       const blob=await Photo.blobOf(c);
       if(blob)download(blob,'avatars-sheet.png');
@@ -2197,39 +2172,45 @@ const App=(()=>{
     Dom.on('drawerDownloadBtn','click',async()=>{
       if(!drawerItem)return;
       const item=drawerItem;
-      const st=Object.assign({},Settings,{workRes:512,crop:1,offsetX:50,offsetY:50,brightness:100,contrast:100,saturation:100,warm:0});
+      const st=Object.assign({},Settings,{workRes:512,crop:1,offsetX:50,offsetY:50,brightness:100,contrast:100,saturation:100,warm:0,sharp:0});
       const fr=Photo.frame(Photo.demo(item.demo||'face'),st);
-      const cnt=PALETTES[clamp(item.palIdx,0,7)];
-      const q=Quantize.medianCut(fr,cnt);
-      const r=Quantize.apply(fr,q.pal,q.map,Settings.dither);
-      const e=await PngEnc.encode(r.indices,q.pal,SIDE,SIDE,Settings.pack);
-      const chunkLen=FILE_SIZE-e.file.length-CHUNK_OH;
-      if(chunkLen<HEADER+enc(item.text).length){Toast.show('Строка не влезает при этой палитре','bad');Sound.failure();return;}
-      const savedColors=State.actualColors,savedDepth=State.depth;
-      State.actualColors=q.pal.length;State.depth=e.depth;
-      const built=Container.build(item.text,e.file,chunkLen);
-      State.actualColors=savedColors;State.depth=savedDepth;
+      const blob=await Photo.blobOf(Photo.canvasOf(fr));
+      if(!blob){Toast.show('Не удалось собрать','bad');return;}
+      const base=new Uint8Array(await blob.arrayBuffer());
+      const bodyLen=clamp(item.capKB,1,64)*1024;
+      if(enc(item.text).length>bodyLen){Toast.show('Строка не влезает','bad');Sound.failure();return;}
+      const built=Container.build(item.text,base,bodyLen);
       if(built.error){Toast.show('Сборка не удалась','bad');return;}
-      const file=PngRead.inject(e.file,built.data);
-      if(!file||file.length!==FILE_SIZE){Toast.show('Размер не совпал','bad');return;}
+      const file=Png.inject(base,built.data);
+      if(!file){Toast.show('PNG не разобран','bad');return;}
       download(new Blob([file],{type:'image/png'}),'avatar-102-'+fp(item.text)+'.png');
     });
     Dom.on('drawerDeleteBtn','click',()=>{if(!drawerItem)return;const it=drawerItem;closeDrawer();Gallery.remove([it]);});
 
+    Dom.on('runForensicBtn','click',()=>{
+      if(!State.pixels){Toast.show('Сначала загрузи фото','warn');return;}
+      State.forensic=Forensic.run(State.pixels);
+      renderDetectors();
+      const signals=document.querySelectorAll('#detectorList .det.is-signal').length;
+      if(signals)Sound.failure();else Sound.success();
+      Toast.show(signals?'Стегоанализ: есть сигналы':'Стегоанализ: пиксели чистые',signals?'bad':'ok');
+    });
     Dom.on('runChecksBtn','click',()=>{runChecks().catch(e=>{Diagnostics.log(e,'checks');Toast.show('Ошибка проверок','bad');});});
-    Dom.on('remeasureBtn','click',()=>{State.levelsSig=0;request('measure');Toast.show('Перезамер всех уровней','ok');});
     Dom.on('reportBtn','click',()=>{
       const L=['field;value'];
       L.push('source;'+State.sourceName,'dims;'+State.sourceDims,'work_res;'+Settings.workRes);
-      L.push('final_side;'+SIDE,'file_bytes;'+(State.file?State.file.length:0));
-      L.push('palette_requested;'+paletteCount(),'palette_actual;'+State.actualColors,'bit_depth;'+State.depth);
-      L.push('photo_bytes;'+State.baseSize,'idat_bytes;'+State.idatLen,'plte_bytes;'+State.plteLen);
-      L.push('chunk_bytes;'+State.chunkLen,'message_bytes;'+State.msgLen,'capacity_bytes;'+State.capacity);
-      L.push('entropy_bits;'+State.entropyBits.toFixed(4));
-      L.push('dev_mean;'+State.dev.mean.toFixed(3),'dev_p99;'+State.dev.p99.toFixed(3),'dev_max;'+State.dev.max);
-      L.push('quality_grade;'+State.gradeInfo.label,'deflate;'+Zlib.mode);
+      L.push('final_side;'+SIDE,'photo_png_bytes;'+State.baseSize,'bytes_per_pixel;'+(State.baseSize/PIXELS).toFixed(3));
+      L.push('chunk_capacity;'+Settings.capKB*1024,'chunk_bytes;'+State.chunkLen,'message_bytes;'+State.msgLen);
+      L.push('file_bytes;'+(State.file?State.file.length:0),'entropy_bits;'+State.entropyBits.toFixed(4));
       L.push('build_ms;'+State.elapsed.toFixed(1),'fingerprint;'+State.fingerprint);
-      State.levels.forEach(l=>L.push('level_'+l.colors+';depth='+l.depth+';photo='+l.photo+';cap='+l.capacity+';grade='+l.grade));
+      if(State.forensic){
+        State.forensic.forEach(d=>{
+          L.push('chi_'+d.name+';ratio='+d.chi.ratio.toFixed(2)+';df='+d.chi.df+';p='+d.chi.p.toFixed(6));
+          L.push('runs_'+d.name+';z='+d.runs.z.toFixed(3)+';runs='+d.runs.runs);
+          L.push('rs_'+d.name+';asym='+d.rs.asym.toFixed(4)+';R='+d.rs.R+';S='+d.rs.S);
+          L.push('resid_'+d.name+';corr='+d.res.corr.toFixed(5));
+        });
+      }
       download(new Blob([L.join('\n')],{type:'text/csv;charset=utf-8'}),'avatar-report.csv');
     });
     Dom.on('diagBtn','click',()=>copyText(Diagnostics.text(),'Диагностика скопирована'));
@@ -2237,9 +2218,8 @@ const App=(()=>{
     Dom.on('randomizeBtn','click',()=>{
       if(!State.hasSource){
         const kinds=['face','city','land'],kind=kinds[Math.floor(Math.random()*3)];
-        setSource({canvas:Photo.demo(kind),name:'демо-'+kind,dims:'560×560'});
+        setSource({canvas:Photo.demo(kind),name:'демо-'+kind,dims:'640×640'});
       }
-      Settings.palIdx=Math.floor(Math.random()*8);
       Settings.crop=Math.round((1+Math.random()*1.2)*100)/100;
       Settings.offsetX=30+Math.floor(Math.random()*40);
       Settings.offsetY=30+Math.floor(Math.random()*40);
@@ -2247,23 +2227,25 @@ const App=(()=>{
       Settings.contrast=85+Math.floor(Math.random()*50);
       Settings.saturation=60+Math.floor(Math.random()*100);
       Settings.warm=Math.floor(Math.random()*40)-20;
-      Settings.dither=Math.random()<.4;
-      syncControls();saveSettings();request('build');
-      Toast.show('Случайные параметры','ok');
+      Settings.sharp=Math.floor(Math.random()*7)*10;
+      syncControls();saveSettings();request(State.built?'build':'measure');
+      Toast.show('Случайные параметры кадра','ok');
     });
     Dom.on('resetBtn','click',()=>{
       Object.assign(Settings,DEFAULTS);
-      State.built=false;State.file=null;State.fileBlob=null;State.levels=[];State.levelsSig=0;
-      State.msgLen=0;State.chunkLen=0;State.entropyBits=0;State.view='avatar';
+      State.built=false;State.file=null;State.fileBlob=null;State.forensic=null;
+      State.msgLen=0;State.chunkLen=0;State.bodyLen=0;State.entropyBits=0;State.view='avatar';
       Dom.value('messageInput','');
       Dom.cls('viewport','has-image',false);
       const em=Dom.get('resultEmpty'),bo=Dom.get('resultBody');
       if(em)em.style.display='';if(bo)bo.style.display='none';
-      ['downloadBtn','verifyBtn','saveGalleryBtn','copyTextBtn','downloadBigBtn','deckDownloadBtn'].forEach(id=>Dom.disabled(id,true));
+      ['downloadBtn','verifyBtn','saveGalleryBtn','downloadCleanBtn','downloadBigBtn','deckDownloadBtn'].forEach(id=>Dom.disabled(id,true));
       const cl=Dom.get('checkList');if(cl)cl.innerHTML='';
       const cv=Dom.get('checkVerdict');
       if(cv){cv.className='verdict is-idle';cv.innerHTML='<i class="verdict-dot"></i><span>Проверки не запускались</span>';}
-      syncControls();saveSettings();renderLevels();
+      const fv=Dom.get('forensicVerdict');
+      if(fv){fv.className='verdict is-idle';fv.innerHTML='<i class="verdict-dot"></i><span>Детекторы не запускались</span>';}
+      syncControls();saveSettings();renderDetectors();renderChunkTable();
       if(State.hasSource)request('measure');
       refreshInput();refreshResult();
       Toast.show('Настройки сброшены','ok');
@@ -2275,9 +2257,9 @@ const App=(()=>{
       const b=Dom.get('soundBtn');if(b)b.setAttribute('aria-pressed',String(on));
     });
 
-    Dom.on('tabWork','click',()=>showPanel('Work'));
+    Dom.on('tabStudio','click',()=>showPanel('Studio'));
     Dom.on('tabGallery','click',()=>showPanel('Gallery'));
-    Dom.on('tabVerify','click',()=>showPanel('Verify'));
+    Dom.on('tabForensic','click',()=>showPanel('Forensic'));
 
     document.addEventListener('paste',e=>{
       if(!e.clipboardData)return;
@@ -2308,17 +2290,16 @@ const App=(()=>{
       const k=e.key.toLowerCase();
       if(k==='g'||k==='п'){request('build');e.preventDefault();}
       else if(k==='e'||k==='у'){const b=Dom.get('verifyBtn');if(b&&!b.disabled)b.click();e.preventDefault();}
-      else if(k==='b'||k==='и'){const b=Dom.get('viewBytesBtn');if(b)b.click();e.preventDefault();}
+      else if(k==='f'||k==='а'){const b=Dom.get('runForensicBtn');if(b)b.click();e.preventDefault();}
     });
     window.addEventListener('pointerdown',function unlock(){Sound.unlock();window.removeEventListener('pointerdown',unlock);});
     window.addEventListener('error',e=>{Diagnostics.log(e.error||e.message,'window');});
     window.addEventListener('unhandledrejection',e=>{Diagnostics.log(e.reason,'promise');});
 
     Gallery.buildFilters();
-    syncControls();refreshInput();renderLevels();paintPalette();
-    Dom.text('engineTag','ChaCha20 · PLTE '+PngEnc.depthFor(paletteCount())+' бит');
+    syncControls();refreshInput();renderDetectors();renderChunkTable();
     Dom.text('footerStatus','загрузи фото → введи строку → собери файл');
-    setSource({canvas:Photo.demo('face'),name:'демо-портрет',dims:'560×560'});
+    setSource({canvas:Photo.demo('face'),name:'демо-портрет',dims:'640×640'});
   }
 
   return {init,openItem,openDrawer};
